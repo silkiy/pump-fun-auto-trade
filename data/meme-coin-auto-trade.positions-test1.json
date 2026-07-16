@@ -1,0 +1,7269 @@
+[{
+  "_id": {
+    "$oid": "6a53a5e5589852e496f4f579"
+  },
+  "mint": "FPQgheakHXLpLwTPLSwAaKk1Yu7j5T8ZZtHXo4Nspump",
+  "name": "19coin",
+  "symbol": "19",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.322900808988559e-7,
+  "solSpent": 0.05,
+  "tokensBought": "383357402347",
+  "entryTime": {
+    "$date": "2026-07-12T14:34:13.126Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:34:13.135Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:46:33.831Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 7.128184707111436e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:46:33.830Z"
+  },
+  "pnlPct": -45.378312,
+  "pnlSol": -0.022689156000000002,
+  "solReceived": 0.027310844
+},
+{
+  "_id": {
+    "$oid": "6a53a6d5589852e496f4f57a"
+  },
+  "mint": "DHVxvZxfX8e7cgSmmo6bB2MACCFnKzvWy7XkJLeZpump",
+  "name": "8",
+  "symbol": "8",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.973248329806573e-8,
+  "solSpent": 0.05,
+  "tokensBought": "878012106455",
+  "entryTime": {
+    "$date": "2026-07-12T14:38:13.127Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:38:13.128Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:38:18.151Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.519159373273313e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:38:18.150Z"
+  },
+  "pnlPct": -38.25938800000001,
+  "pnlSol": -0.019129694000000003,
+  "solReceived": 0.030870306
+},
+{
+  "_id": {
+    "$oid": "6a53a6e3589852e496f4f57b"
+  },
+  "mint": "DJDpWmKXtGUfo51y81EwPHwZcqWzQuYqgY9FpZn8pump",
+  "name": "42coin",
+  "symbol": "42",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.88467707923777e-8,
+  "solSpent": 0.05,
+  "tokensBought": "725479938785",
+  "entryTime": {
+    "$date": "2026-07-12T14:38:27.908Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:38:27.909Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:39:33.266Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.6813982774764515e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:39:33.265Z"
+  },
+  "pnlPct": -46.625796,
+  "pnlSol": -0.023312898000000002,
+  "solReceived": 0.026687102
+},
+{
+  "_id": {
+    "$oid": "6a53a75c589852e496f4f57c"
+  },
+  "mint": "deKjehFFnB5QHduq5QkDeW2D6WEEXSL1PWdeznxpump",
+  "name": "Return To Pump",
+  "symbol": "RTP",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.728257046292483e-7,
+  "solSpent": 0.05,
+  "tokensBought": "278782315730",
+  "entryTime": {
+    "$date": "2026-07-12T14:40:28.041Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:40:28.042Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:43:08.681Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 8.985455172733924e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:43:08.680Z"
+  },
+  "pnlPct": -49.923604,
+  "pnlSol": -0.024961802,
+  "solReceived": 0.025038198
+},
+{
+  "_id": {
+    "$oid": "6a53a798589852e496f4f57d"
+  },
+  "mint": "8ChhuZEkCk587Wixkqt84EK4r2EyB6LqV41YhaNVpump",
+  "name": "0coin",
+  "symbol": "0",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.8262373038140976e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1042504133251",
+  "entryTime": {
+    "$date": "2026-07-12T14:41:28.277Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:41:28.278Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:43:48.948Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.0246133689958873e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T14:43:48.948Z"
+  },
+  "pnlPct": 113.23612999999999,
+  "pnlSol": 0.056618064999999995,
+  "solReceived": 0.106618065
+},
+{
+  "_id": {
+    "$oid": "6a53a801589852e496f4f57e"
+  },
+  "mint": "3sw8m9ptJP4BmtHYdtXALr7Ffyn4zzRyi92R2q47dABp",
+  "name": "$50 is all you need",
+  "symbol": "$50",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.855883265218308e-8,
+  "solSpent": 0.05,
+  "tokensBought": "514879347704",
+  "entryTime": {
+    "$date": "2026-07-12T14:43:13.583Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:43:13.584Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:45:18.794Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.715485150438562e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:45:18.793Z"
+  },
+  "pnlPct": -41.184646,
+  "pnlSol": -0.020592323000000003,
+  "solReceived": 0.029407677
+},
+{
+  "_id": {
+    "$oid": "6a53a8aa589852e496f4f57f"
+  },
+  "mint": "AX7YFRWbBLLuqpTaqqga7sNXtQ7ta1AJRfojzWXbpump",
+  "name": "Adcoin",
+  "symbol": "AD",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.6963002662800134e-8,
+  "solSpent": 0.05,
+  "tokensBought": "952134609513",
+  "entryTime": {
+    "$date": "2026-07-12T14:46:02.254Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:46:02.254Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:01:05.124Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.879246235729459e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T15:01:05.124Z"
+  },
+  "pnlPct": -45.220728,
+  "pnlSol": -0.022610364000000004,
+  "solReceived": 0.027389636
+},
+{
+  "_id": {
+    "$oid": "6a53a8f1589852e496f4f580"
+  },
+  "mint": "Et1ExZ3Pmf1oduVWgx8dJ1o4c8YsYm83ghk1zDMFpump",
+  "name": "This coin will be",
+  "symbol": "#1 ",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.710218282279318e-8,
+  "solSpent": 0.05,
+  "tokensBought": "874603283045",
+  "entryTime": {
+    "$date": "2026-07-12T14:47:13.685Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:47:13.686Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:49:49.127Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.3435431741586e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:49:49.127Z"
+  },
+  "pnlPct": -41.566608,
+  "pnlSol": -0.020783304000000002,
+  "solReceived": 0.029216696
+},
+{
+  "_id": {
+    "$oid": "6a53a91e589852e496f4f581"
+  },
+  "mint": "6oD8n3QCtFnP8ULxYtUvJ7zjotZ8PzPRougZ5ntopump",
+  "name": "Midori chan",
+  "symbol": "Midori",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.12766367380525e-8,
+  "solSpent": 0.05,
+  "tokensBought": "973904377535",
+  "entryTime": {
+    "$date": "2026-07-12T14:47:58.153Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:47:58.154Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:03:00.266Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.854831333711686e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T15:03:00.266Z"
+  },
+  "pnlPct": -5.550134000000012,
+  "pnlSol": -0.002775067000000006,
+  "solReceived": 0.047224933
+},
+{
+  "_id": {
+    "$oid": "6a53a996589852e496f4f582"
+  },
+  "mint": "A2FwzoYZo6UsnyA6mtx6BHKN4WAhQVxFg5ir3VbMpump",
+  "name": "Sørsloth",
+  "symbol": "Sloth",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1229965283176854e-7,
+  "solSpent": 0.05,
+  "tokensBought": "443996488431",
+  "entryTime": {
+    "$date": "2026-07-12T14:49:58.533Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:49:58.534Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:52:54.420Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.013696148376169e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:52:54.419Z"
+  },
+  "pnlPct": -55.50338600000001,
+  "pnlSol": -0.027751693000000004,
+  "solReceived": 0.022248307
+},
+{
+  "_id": {
+    "$oid": "6a53aa95589852e496f4f583"
+  },
+  "mint": "2TzJYbzAxRfygXCuXNFyQ2XcM3f5F6hSMFVDyjvDjt92",
+  "name": "Peanut The Turtle",
+  "symbol": "PNUT",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1731805774428737e-7,
+  "solSpent": 0.05,
+  "tokensBought": "469708714551",
+  "entryTime": {
+    "$date": "2026-07-12T14:54:13.653Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:54:13.654Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:57:05.010Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.858654799336485e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:57:05.008Z"
+  },
+  "pnlPct": -54.383272000000005,
+  "pnlSol": -0.027191636,
+  "solReceived": 0.022808364
+},
+{
+  "_id": {
+    "$oid": "6a53abd1589852e496f4f584"
+  },
+  "mint": "ZxEGjEiv2ATcVnGFcXJds2SGp7v2gRWLr54sLFapump",
+  "name": "SOLANA SUMMER",
+  "symbol": "SUMMER",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.614325315354004e-8,
+  "solSpent": 0.05,
+  "tokensBought": "889532740767",
+  "entryTime": {
+    "$date": "2026-07-12T14:59:29.033Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T14:59:29.034Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T14:59:44.935Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.912314022229698e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T14:59:44.935Z"
+  },
+  "pnlPct": -48.231826000000005,
+  "pnlSol": -0.024115913000000003,
+  "solReceived": 0.025884087
+},
+{
+  "_id": {
+    "$oid": "6a53ac1b589852e496f4f585"
+  },
+  "mint": "9kHXYZ8G7aGBMyyiLz3V7AtxWyXgdqJUfT3YL831pump",
+  "name": "GMASCAN",
+  "symbol": "GMA",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1228824452720951e-7,
+  "solSpent": 0.05,
+  "tokensBought": "444912573830",
+  "entryTime": {
+    "$date": "2026-07-12T15:00:43.772Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:00:43.773Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:02:00.107Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.136052299000316e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:02:00.107Z"
+  },
+  "pnlPct": -45.43338200000001,
+  "pnlSol": -0.022716691000000004,
+  "solReceived": 0.027283309
+},
+{
+  "_id": {
+    "$oid": "6a53ac58589852e496f4f586"
+  },
+  "mint": "5tiRKUUKCm5UR3g6Nugh5ATPc7cDoiZwz3NtAnzipump",
+  "name": "Gayhouse",
+  "symbol": "Gayhouse",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.60808590840361e-8,
+  "solSpent": 0.05,
+  "tokensBought": "751640856007",
+  "entryTime": {
+    "$date": "2026-07-12T15:01:44.038Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:01:44.039Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:02:45.171Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.953121177654682e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:02:45.171Z"
+  },
+  "pnlPct": -55.638206000000004,
+  "pnlSol": -0.027819103,
+  "solReceived": 0.022180897
+},
+{
+  "_id": {
+    "$oid": "6a53acb1589852e496f4f587"
+  },
+  "mint": "EhJRHzrDbu4ou3S2z4H5Sf9reSEZPZnLcrZe2mKvpump",
+  "name": "Sukkar",
+  "symbol": "Sukkar",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.223605168797169e-8,
+  "solSpent": 0.05,
+  "tokensBought": "545687653840",
+  "entryTime": {
+    "$date": "2026-07-12T15:03:13.864Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:03:13.865Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:06:20.520Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.1958100111099806e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:06:20.519Z"
+  },
+  "pnlPct": -43.333498000000006,
+  "pnlSol": -0.021666749000000003,
+  "solReceived": 0.028333251
+},
+{
+  "_id": {
+    "$oid": "6a53acb1589852e496f4f588"
+  },
+  "mint": "DFxvxDFMDaj9B4HwW1RbHXgP48hnK73Zpdhb5oHhpump",
+  "name": "Sukkar",
+  "symbol": "Sukkar",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.68769116451712e-8,
+  "solSpent": 0.05,
+  "tokensBought": "608967792391",
+  "entryTime": {
+    "$date": "2026-07-12T15:03:13.941Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:03:13.942Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:03:55.393Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.5131561524478406e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:03:55.393Z"
+  },
+  "pnlPct": -45.07227,
+  "pnlSol": -0.022536135000000002,
+  "solReceived": 0.027463865
+},
+{
+  "_id": {
+    "$oid": "6a53acde589852e496f4f589"
+  },
+  "mint": "7XoS4sxG3YuFctHmTZxZuiNZUxfgjxU4a2i8PFrnpump",
+  "name": "Justice For Christian",
+  "symbol": "CHRISTIAN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.854153909136472e-8,
+  "solSpent": 0.05,
+  "tokensBought": "535326571930",
+  "entryTime": {
+    "$date": "2026-07-12T15:03:58.765Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:03:58.766Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:04:30.314Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.051987964542456e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:04:30.314Z"
+  },
+  "pnlPct": -67.34081799999998,
+  "pnlSol": -0.033670409,
+  "solReceived": 0.016329591
+},
+{
+  "_id": {
+    "$oid": "6a53aced589852e496f4f58a"
+  },
+  "mint": "9j2Smz97EcNpmcXgLRH2S95gTwP75nMBU7P9APZzpump",
+  "name": "Tokabu Spirit Is Trencher Home",
+  "symbol": "TokabuHome",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.010815296423887e-8,
+  "solSpent": 0.05,
+  "tokensBought": "828488442205",
+  "entryTime": {
+    "$date": "2026-07-12T15:04:13.687Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:04:13.688Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:04:45.350Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.55487682950706e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:04:45.350Z"
+  },
+  "pnlPct": -41.14775,
+  "pnlSol": -0.020573875000000002,
+  "solReceived": 0.029426125
+},
+{
+  "_id": {
+    "$oid": "6a53ad0c589852e496f4f58b"
+  },
+  "mint": "DHNW4Bq2Exe5bJcqomkcJxrarK3XzE3uS11P2pNET213",
+  "name": "Nemo",
+  "symbol": "Nemo",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.173865264017995e-8,
+  "solSpent": 0.05,
+  "tokensBought": "638426655718",
+  "entryTime": {
+    "$date": "2026-07-12T15:04:44.016Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:04:44.017Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:08:11.185Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.8002240151507207e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T15:08:11.185Z"
+  },
+  "pnlPct": 129.515682,
+  "pnlSol": 0.064757841,
+  "solReceived": 0.114757841
+},
+{
+  "_id": {
+    "$oid": "6a53ae16589852e496f4f58c"
+  },
+  "mint": "CNRPu34rJFZjrPqLui6KuYnsBUKmHwxKvbwJXmXtgCYB",
+  "name": "Bull McGregor",
+  "symbol": "CONORBULL",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.761561337016382e-8,
+  "solSpent": 0.05,
+  "tokensBought": "511756670464",
+  "entryTime": {
+    "$date": "2026-07-12T15:09:10.303Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:09:10.304Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:15:51.622Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.0024774467504604e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T15:15:51.622Z"
+  },
+  "pnlPct": 104.694966,
+  "pnlSol": 0.052347483,
+  "solReceived": 0.102347483
+},
+{
+  "_id": {
+    "$oid": "6a53ae74589852e496f4f58d"
+  },
+  "mint": "C66ToHmYtJr6RuCPoMqCn9C18VsceV188T7Ej1onpump",
+  "name": "Sign The Petition",
+  "symbol": "PETITION",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.946329726332626e-7,
+  "solSpent": 0.05,
+  "tokensBought": "256731605949",
+  "entryTime": {
+    "$date": "2026-07-12T15:10:44.464Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:10:44.464Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:12:06.113Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 9.890451354109799e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:12:06.113Z"
+  },
+  "pnlPct": -49.239014000000005,
+  "pnlSol": -0.024619507000000002,
+  "solReceived": 0.025380493
+},
+{
+  "_id": {
+    "$oid": "6a53aedd589852e496f4f58e"
+  },
+  "mint": "E5SaRCqd8YjGj16a7fEbMmrJ9gWXLNnUesF8iex9Fs9E",
+  "name": "$20 and a dream",
+  "symbol": "$20",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.155501461469853e-8,
+  "solSpent": 0.05,
+  "tokensBought": "531946528294",
+  "entryTime": {
+    "$date": "2026-07-12T15:12:29.044Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:12:29.047Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:13:26.194Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.4707137354911995e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:13:26.194Z"
+  },
+  "pnlPct": -41.837790000000005,
+  "pnlSol": -0.020918895000000003,
+  "solReceived": 0.029081105
+},
+{
+  "_id": {
+    "$oid": "6a53af28589852e496f4f58f"
+  },
+  "mint": "BKCguSQ6CJUg2UTtLgAYWu9CPLfibCZeMivh5rWeQUpa",
+  "name": "Flying Weed Dog",
+  "symbol": "TOKYO",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.2679139185466903e-7,
+  "solSpent": 0.05,
+  "tokensBought": "410567925374",
+  "entryTime": {
+    "$date": "2026-07-12T15:13:44.035Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:13:44.036Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:15:21.424Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8959029761626024e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:15:21.423Z"
+  },
+  "pnlPct": -76.229958,
+  "pnlSol": -0.038114979,
+  "solReceived": 0.011885021
+},
+{
+  "_id": {
+    "$oid": "6a53af82589852e496f4f590"
+  },
+  "mint": "8SYZAW6ksXJCymaEaRKjJd93h5NtGgoM1WKMHFnBbhgJ",
+  "name": "$150 is all you need",
+  "symbol": "$150",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1790190008820034e-7,
+  "solSpent": 0.05,
+  "tokensBought": "423737464881",
+  "entryTime": {
+    "$date": "2026-07-12T15:15:14.049Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:15:14.049Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:15:21.424Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.391426778817248e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:15:21.424Z"
+  },
+  "pnlPct": -62.802168,
+  "pnlSol": -0.031401084,
+  "solReceived": 0.018598916
+},
+{
+  "_id": {
+    "$oid": "6a53af91589852e496f4f591"
+  },
+  "mint": "2Lnurh52mxKsRZ5yTymC3YTdmACb5LdpDAjazLaZpump",
+  "name": "$150 is all you need",
+  "symbol": "$150",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.897190106118104e-8,
+  "solSpent": 0.05,
+  "tokensBought": "592496630179",
+  "entryTime": {
+    "$date": "2026-07-12T15:15:29.141Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:15:29.142Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:15:46.345Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.495375458207961e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:15:46.345Z"
+  },
+  "pnlPct": -46.767376000000006,
+  "pnlSol": -0.023383688000000003,
+  "solReceived": 0.026616312
+},
+{
+  "_id": {
+    "$oid": "6a53affa589852e496f4f592"
+  },
+  "mint": "DPQxyNopEdKbvsLT7EdrZ1nr5ppYEZTuQV4FmsXGpump",
+  "name": "$200 is all you need",
+  "symbol": "$200",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.861158054658473e-8,
+  "solSpent": 0.05,
+  "tokensBought": "727965452982",
+  "entryTime": {
+    "$date": "2026-07-12T15:17:14.328Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:17:14.329Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:17:36.796Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.2213002866578106e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:17:36.796Z"
+  },
+  "pnlPct": -53.13422200000001,
+  "pnlSol": -0.026567111000000004,
+  "solReceived": 0.023432889
+},
+{
+  "_id": {
+    "$oid": "6a53b018589852e496f4f593"
+  },
+  "mint": "5Hu7EiF6TdS4Z9qBUuG1fg7sa3i7NRt5fZJZcLzdpump",
+  "name": "OG",
+  "symbol": "OG",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.1002403632552295e-8,
+  "solSpent": 0.05,
+  "tokensBought": "972091904297",
+  "entryTime": {
+    "$date": "2026-07-12T15:17:44.396Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:17:44.396Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:18:11.627Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.039649683448036e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:18:11.627Z"
+  },
+  "pnlPct": -40.959393999999996,
+  "pnlSol": -0.020479697,
+  "solReceived": 0.029520303
+},
+{
+  "_id": {
+    "$oid": "6a53b027589852e496f4f594"
+  },
+  "mint": "853iWM242uyz1Um3z23vjWePVGMkVVZRNR9Us8ds8yMg",
+  "name": "$150 is all you need",
+  "symbol": "$150",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.838012765832081e-8,
+  "solSpent": 0.05,
+  "tokensBought": "637282433273",
+  "entryTime": {
+    "$date": "2026-07-12T15:17:59.212Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:17:59.213Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:18:41.627Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.8813449374849784e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:18:41.627Z"
+  },
+  "pnlPct": -50.564334,
+  "pnlSol": -0.025282167,
+  "solReceived": 0.024717833
+},
+{
+  "_id": {
+    "$oid": "6a53b0cc589852e496f4f595"
+  },
+  "mint": "Hqeh9ciEf1X5QM4isZq6decqEE31kwypxRpRgAsYpump",
+  "name": "Pussycoin",
+  "symbol": "Pussycoin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.28265593700734e-7,
+  "solSpent": 0.05,
+  "tokensBought": "397849613707",
+  "entryTime": {
+    "$date": "2026-07-12T15:20:44.576Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:20:44.577Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:22:02.214Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 7.297328067069797e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:22:02.214Z"
+  },
+  "pnlPct": -41.969978000000005,
+  "pnlSol": -0.020984989000000003,
+  "solReceived": 0.029015011
+},
+{
+  "_id": {
+    "$oid": "6a53b0ea589852e496f4f596"
+  },
+  "mint": "FEwhALUXw9bwsaMDJNnrHotZQVmEJTgZgVPpGropump",
+  "name": "INFINITE PUMP GLITCH",
+  "symbol": "IPG",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.618810534033721e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1081127876117",
+  "entryTime": {
+    "$date": "2026-07-12T15:21:14.368Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:21:14.369Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:30:07.668Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.0318059674498981e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T15:30:07.668Z"
+  },
+  "pnlPct": 122.671836,
+  "pnlSol": 0.061335918,
+  "solReceived": 0.111335918
+},
+{
+  "_id": {
+    "$oid": "6a53b126589852e496f4f597"
+  },
+  "mint": "Bo6S6xj8KWT7iFtHA4tBJ5jYzR4AHMyjEHgUaXt5pump",
+  "name": "Pussycoin",
+  "symbol": "Pussycoin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0095628094454458e-7,
+  "solSpent": 0.05,
+  "tokensBought": "512149510338",
+  "entryTime": {
+    "$date": "2026-07-12T15:22:14.514Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:22:14.515Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:22:32.078Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.2187857131187796e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:22:32.078Z"
+  },
+  "pnlPct": -46.578864,
+  "pnlSol": -0.023289432000000002,
+  "solReceived": 0.026710568
+},
+{
+  "_id": {
+    "$oid": "6a53b135589852e496f4f598"
+  },
+  "mint": "CEyYwbeDKVNmz8T9ZktoSBXK7Ycx1EVp35JsHMnSE4na",
+  "name": "Pussycoin",
+  "symbol": "Pussycoin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0723994670044033e-7,
+  "solSpent": 0.05,
+  "tokensBought": "465847732621",
+  "entryTime": {
+    "$date": "2026-07-12T15:22:29.525Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:22:29.526Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:24:02.156Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.211135433069779e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:24:02.156Z"
+  },
+  "pnlPct": -70.09591,
+  "pnlSol": -0.035047955000000006,
+  "solReceived": 0.014952045
+},
+{
+  "_id": {
+    "$oid": "6a53b1da589852e496f4f599"
+  },
+  "mint": "3XXsjwG1W7pffCN5UNkki9Ej9PFGenwEYExwXzh9pump",
+  "name": "Bomb Sol",
+  "symbol": "BSOL",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.857712058995921e-8,
+  "solSpent": 0.05,
+  "tokensBought": "543839465712",
+  "entryTime": {
+    "$date": "2026-07-12T15:25:14.510Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:25:14.511Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:40:18.575Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 7.920237456884262e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T15:40:18.575Z"
+  },
+  "pnlPct": -13.926670000000001,
+  "pnlSol": -0.006963335000000001,
+  "solReceived": 0.043036665
+},
+{
+  "_id": {
+    "$oid": "6a53b2d9589852e496f4f59a"
+  },
+  "mint": "FgQqBxdE93fSW8kDDE7jAsGMxphVgPCmsfiEsZkrpump",
+  "name": "Queefcoin",
+  "symbol": "QUEEF",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.083217657846684e-8,
+  "solSpent": 0.05,
+  "tokensBought": "549957193433",
+  "entryTime": {
+    "$date": "2026-07-12T15:29:29.477Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:29:29.478Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:31:17.661Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.290959995566436e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:31:17.661Z"
+  },
+  "pnlPct": -41.844972000000006,
+  "pnlSol": -0.020922486000000004,
+  "solReceived": 0.029077514
+},
+{
+  "_id": {
+    "$oid": "6a53b351589852e496f4f59b"
+  },
+  "mint": "3pP8ZnNNrjMmEMxhkhQE45foPwSex631mX8BKTGbpump",
+  "name": "Louis Vuitton",
+  "symbol": "LV",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.26412641569371e-8,
+  "solSpent": 0.05,
+  "tokensBought": "687603035347",
+  "entryTime": {
+    "$date": "2026-07-12T15:31:29.608Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:31:29.609Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:31:57.922Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.035830853774321e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:31:57.922Z"
+  },
+  "pnlPct": -44.541706000000005,
+  "pnlSol": -0.022270853000000004,
+  "solReceived": 0.027729147
+},
+{
+  "_id": {
+    "$oid": "6a53b360589852e496f4f59c"
+  },
+  "mint": "g2rQ6TEjzzbrQ45Pko25y22XLHfRwYf2vJC2qeWpump",
+  "name": "Queef",
+  "symbol": "Queefcoin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.525446464955997e-8,
+  "solSpent": 0.05,
+  "tokensBought": "765396088499",
+  "entryTime": {
+    "$date": "2026-07-12T15:31:44.840Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:31:44.841Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:33:42.963Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.797023824420137e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:33:42.962Z"
+  },
+  "pnlPct": -41.923732,
+  "pnlSol": -0.020961866000000003,
+  "solReceived": 0.029038134
+},
+{
+  "_id": {
+    "$oid": "6a53b37e589852e496f4f59d"
+  },
+  "mint": "3XRE6BDc8rD9GPC7f8x6Cis5N7yDbh3mWyaqceCnpump",
+  "name": "Birkin bag",
+  "symbol": "BIRKIN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0675296858932162e-7,
+  "solSpent": 0.05,
+  "tokensBought": "467971897187",
+  "entryTime": {
+    "$date": "2026-07-12T15:32:14.716Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:32:14.717Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:35:48.105Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.390531131814363e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:35:48.105Z"
+  },
+  "pnlPct": -40.227632,
+  "pnlSol": -0.020113816000000003,
+  "solReceived": 0.029886184
+},
+{
+  "_id": {
+    "$oid": "6a53b3d8589852e496f4f59e"
+  },
+  "mint": "H3uaZWxeNUsRt2qVZzHtj47Poz9ydXn4LKqgAMdsAn9p",
+  "name": "neko",
+  "symbol": "neko",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.118341404727273e-8,
+  "solSpent": 0.05,
+  "tokensBought": "528596619756",
+  "entryTime": {
+    "$date": "2026-07-12T15:33:44.769Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:33:44.770Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:34:33.024Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.713400868429131e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:34:33.024Z"
+  },
+  "pnlPct": -60.764452000000006,
+  "pnlSol": -0.030382226000000002,
+  "solReceived": 0.019617774
+},
+{
+  "_id": {
+    "$oid": "6a53b423589852e496f4f59f"
+  },
+  "mint": "4zN5iGuGdzs29M55kumFhYEN1Ps1Wtx6suZZCRGwteBR",
+  "name": "Angelcirce",
+  "symbol": "Angel",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.869215296829828e-8,
+  "solSpent": 0.05,
+  "tokensBought": "832494340337",
+  "entryTime": {
+    "$date": "2026-07-12T15:34:59.907Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:34:59.907Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:35:23.150Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.290538926675185e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:35:23.150Z"
+  },
+  "pnlPct": -45.25897400000001,
+  "pnlSol": -0.022629487000000004,
+  "solReceived": 0.027370513
+},
+{
+  "_id": {
+    "$oid": "6a53b450589852e496f4f5a0"
+  },
+  "mint": "8srx7LL6qvJWrSwm64WhNZKSE8K7DLLt2TKEzbjFpump",
+  "name": "Foid",
+  "symbol": "Foid",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1153788589215915e-7,
+  "solSpent": 0.05,
+  "tokensBought": "447174727963",
+  "entryTime": {
+    "$date": "2026-07-12T15:35:44.679Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:35:44.680Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:36:08.366Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.6602016435724814e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:36:08.366Z"
+  },
+  "pnlPct": -58.343924,
+  "pnlSol": -0.029171962000000003,
+  "solReceived": 0.020828038
+},
+{
+  "_id": {
+    "$oid": "6a53b460589852e496f4f5a1"
+  },
+  "mint": "4FNB4bXAVJDTSkKsVUBvKZibWKsDqUHqiLsXUK1spump",
+  "name": "Hoodtards",
+  "symbol": "Hoodtards",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.8533982441820466e-8,
+  "solSpent": 0.05,
+  "tokensBought": "823005244644",
+  "entryTime": {
+    "$date": "2026-07-12T15:36:00.087Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:36:00.087Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:36:08.366Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8024436031361183e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:36:08.366Z"
+  },
+  "pnlPct": -53.906878000000006,
+  "pnlSol": -0.026953439000000003,
+  "solReceived": 0.023046561
+},
+{
+  "_id": {
+    "$oid": "6a53b46f589852e496f4f5a2"
+  },
+  "mint": "FpTjgLXCtRsK3HaPGbPTPXna18iLV3A1DMAwnz9Jpump",
+  "name": "dam dam di di di di",
+  "symbol": " 棱角猫",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.1339440838748e-8,
+  "solSpent": 0.05,
+  "tokensBought": "700144051166",
+  "entryTime": {
+    "$date": "2026-07-12T15:36:15.028Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:36:15.028Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:37:13.301Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.858423682131373e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:37:13.301Z"
+  },
+  "pnlPct": -60.000222,
+  "pnlSol": -0.030000111000000003,
+  "solReceived": 0.019999889
+},
+{
+  "_id": {
+    "$oid": "6a53b4aa589852e496f4f5a3"
+  },
+  "mint": "4gAdZ5ZJR1bkr2u2ZZKUt2YxuafXfZJuv7B1w4CTpump",
+  "name": "Solana Sisters",
+  "symbol": "SISTERS",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1303232262596371e-7,
+  "solSpent": 0.05,
+  "tokensBought": "440541748939",
+  "entryTime": {
+    "$date": "2026-07-12T15:37:14.865Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:37:14.866Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:45:43.324Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.074343990811243e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:45:43.323Z"
+  },
+  "pnlPct": -46.512326,
+  "pnlSol": -0.023256163000000003,
+  "solReceived": 0.026743837
+},
+{
+  "_id": {
+    "$oid": "6a53b55f589852e496f4f5a4"
+  },
+  "mint": "6SHR3bkFx6FkWXgTQPY1ZntEUJgSxCCkFP9M3PrPpump",
+  "name": "pussy coin",
+  "symbol": "pussy",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0591305766733105e-7,
+  "solSpent": 0.05,
+  "tokensBought": "484395125999",
+  "entryTime": {
+    "$date": "2026-07-12T15:40:15.166Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:40:15.167Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:43:33.733Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.2710798578515615e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:43:33.732Z"
+  },
+  "pnlPct": -58.64526800000001,
+  "pnlSol": -0.029322634000000004,
+  "solReceived": 0.020677366
+},
+{
+  "_id": {
+    "$oid": "6a53b56e589852e496f4f5a5"
+  },
+  "mint": "878VqvBQ1Lum5WLyx1ctcYgct6bcCqsK8cDRfDEzpump",
+  "name": "Sam Stealman",
+  "symbol": "Stealman",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.45428394855854e-8,
+  "solSpent": 0.05,
+  "tokensBought": "699708231169",
+  "entryTime": {
+    "$date": "2026-07-12T15:40:30.519Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:40:30.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:41:58.781Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.7672299717195536e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:41:58.780Z"
+  },
+  "pnlPct": -47.320638,
+  "pnlSol": -0.023660319000000003,
+  "solReceived": 0.026339681
+},
+{
+  "_id": {
+    "$oid": "6a53b5e9589852e496f4f5a6"
+  },
+  "mint": "8WusVNqAKcTtSgmCJ3CtREdH1yn3rXeyGSuovbifpump",
+  "name": "LoveIslandBirkinPinkRoses",
+  "symbol": "GIRLS",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.59042163953075e-8,
+  "solSpent": 0.05,
+  "tokensBought": "511160776230",
+  "entryTime": {
+    "$date": "2026-07-12T15:42:33.619Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:42:33.620Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:43:33.734Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.3296255309254295e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:43:33.733Z"
+  },
+  "pnlPct": -55.76352800000001,
+  "pnlSol": -0.027881764000000003,
+  "solReceived": 0.022118236
+},
+{
+  "_id": {
+    "$oid": "6a53b6a8589852e496f4f5a7"
+  },
+  "mint": "8hog1EbVKpoCQXcJtQmGm1xPCrhpu74egaymzWUppump",
+  "name": "Plush Bull",
+  "symbol": "PLUSHBULL",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.2868189059136183e-7,
+  "solSpent": 0.05,
+  "tokensBought": "388253438030",
+  "entryTime": {
+    "$date": "2026-07-12T15:45:44.025Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:45:44.027Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:58:17.247Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.636881258475147e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T15:58:17.246Z"
+  },
+  "pnlPct": 104.52836799999999,
+  "pnlSol": 0.05226418399999999,
+  "solReceived": 0.102264184
+},
+{
+  "_id": {
+    "$oid": "6a53b6f8589852e496f4f5a8"
+  },
+  "mint": "DY7Bjy8sbgVWv1ywq1ZmeBKnmQnWKReaKLLXnCbGpump",
+  "name": "Pussy",
+  "symbol": "Pussy",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0760920478722995e-7,
+  "solSpent": 0.05,
+  "tokensBought": "464094937981",
+  "entryTime": {
+    "$date": "2026-07-12T15:47:04.734Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:47:04.735Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:53:35.084Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.759465686412904e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:53:35.083Z"
+  },
+  "pnlPct": -46.574388000000006,
+  "pnlSol": -0.023287194000000004,
+  "solReceived": 0.026712806
+},
+{
+  "_id": {
+    "$oid": "6a53b75d589852e496f4f5a9"
+  },
+  "mint": "AHKtMEsu3mVMjoX5wA8JsBhfCj5vo4gP9kxY6nyapump",
+  "name": "pussy",
+  "symbol": "pussy",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1160850115558484e-7,
+  "solSpent": 0.05,
+  "tokensBought": "447665983485",
+  "entryTime": {
+    "$date": "2026-07-12T15:48:45.447Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:48:45.448Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:50:49.643Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.766863867976512e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:50:49.643Z"
+  },
+  "pnlPct": -66.29038800000001,
+  "pnlSol": -0.033145194,
+  "solReceived": 0.016854806
+},
+{
+  "_id": {
+    "$oid": "6a53b820589852e496f4f5aa"
+  },
+  "mint": "6oLEEPMgf6hTwGYwZJMtrrjWpgeA2P38fwPV6a52miAv",
+  "name": "The Nietzschean Moose",
+  "symbol": "Moose",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.893280110328601e-8,
+  "solSpent": 0.05,
+  "tokensBought": "706341509345",
+  "entryTime": {
+    "$date": "2026-07-12T15:52:00.513Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:52:00.513Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:54:25.014Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.806316389613338e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:54:25.014Z"
+  },
+  "pnlPct": -46.270082,
+  "pnlSol": -0.023135041000000002,
+  "solReceived": 0.026864959
+},
+{
+  "_id": {
+    "$oid": "6a53b898589852e496f4f5ab"
+  },
+  "mint": "3X4oYbtQFUHdwxgMfMmgDu58xtUSSUZNStocTAy1pump",
+  "name": "This will attract girls",
+  "symbol": "RIZZ",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.101164308229144e-8,
+  "solSpent": 0.05,
+  "tokensBought": "818592138090",
+  "entryTime": {
+    "$date": "2026-07-12T15:54:00.383Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:54:00.383Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:54:55.004Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8877965102409983e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:54:55.004Z"
+  },
+  "pnlPct": -52.75807800000001,
+  "pnlSol": -0.026379039000000003,
+  "solReceived": 0.023620961
+},
+{
+  "_id": {
+    "$oid": "6a53b8b6589852e496f4f5ac"
+  },
+  "mint": "9Zf2ripbF9RmiGKaMqXNkJWJ8oqNzcvne1X4vYVbpump",
+  "name": "Memecoin Bagworker",
+  "symbol": "FERRE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.671455329005856e-8,
+  "solSpent": 0.05,
+  "tokensBought": "747061742007",
+  "entryTime": {
+    "$date": "2026-07-12T15:54:30.824Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:54:30.824Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:55:45.188Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.724752708607407e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:55:45.188Z"
+  },
+  "pnlPct": -44.39228000000001,
+  "pnlSol": -0.022196140000000003,
+  "solReceived": 0.02780386
+},
+{
+  "_id": {
+    "$oid": "6a53b8e3589852e496f4f5ad"
+  },
+  "mint": "EZGXN1EMLvHAmZ5UDdh6NvAXgadbBdY6C2ToB26epump",
+  "name": "Girls Who Invest",
+  "symbol": "GWI",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.200996562367921e-8,
+  "solSpent": 0.05,
+  "tokensBought": "701397765459",
+  "entryTime": {
+    "$date": "2026-07-12T15:55:15.718Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:55:15.718Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:56:30.169Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.5916753568538374e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T15:56:30.169Z"
+  },
+  "pnlPct": 122.93181,
+  "pnlSol": 0.061465905,
+  "solReceived": 0.111465905
+},
+{
+  "_id": {
+    "$oid": "6a53b910589852e496f4f5ae"
+  },
+  "mint": "5V1tP6steaqv6rh7YKffJwkpxJEnvHrfvcs6N5qrpump",
+  "name": "The Journey of Felix",
+  "symbol": "FELIX",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.361387857256641e-8,
+  "solSpent": 0.05,
+  "tokensBought": "908161175666",
+  "entryTime": {
+    "$date": "2026-07-12T15:56:00.852Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:56:00.852Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:57:40.314Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.1179323051993666e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:57:40.314Z"
+  },
+  "pnlPct": -43.418870000000005,
+  "pnlSol": -0.021709435000000003,
+  "solReceived": 0.028290565
+},
+{
+  "_id": {
+    "$oid": "6a53b92e589852e496f4f5af"
+  },
+  "mint": "AkTiihYZMyaLa19jWPDHs3dmVEPaKpWdtLKw4GJ4pump",
+  "name": "This will attract girls",
+  "symbol": "Money",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.946744995994124e-8,
+  "solSpent": 0.05,
+  "tokensBought": "628567035864",
+  "entryTime": {
+    "$date": "2026-07-12T15:56:30.674Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:56:30.674Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T15:57:35.360Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.268674512867406e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T15:57:35.360Z"
+  },
+  "pnlPct": -46.375852,
+  "pnlSol": -0.023187926,
+  "solReceived": 0.026812074
+},
+{
+  "_id": {
+    "$oid": "6a53b999589852e496f4f5b0"
+  },
+  "mint": "GHrCD8bDesmy75STJwPqpUP1BmGLRTQgXkWbQSB4pump",
+  "name": "Nemo",
+  "symbol": "Nemo",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.649711294201699e-8,
+  "solSpent": 0.05,
+  "tokensBought": "577506750634",
+  "entryTime": {
+    "$date": "2026-07-12T15:58:17.812Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T15:58:17.813Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:08:11.445Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.1402090324292005e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:08:11.445Z"
+  },
+  "pnlPct": -63.750838,
+  "pnlSol": -0.031875419,
+  "solReceived": 0.018124581
+},
+{
+  "_id": {
+    "$oid": "6a53ba3c589852e496f4f5b1"
+  },
+  "mint": "BsC2ddHX733s9EGCt9vcoJM5DnQmKt83Rv3eCwAgpump",
+  "name": "Stop the bleeding",
+  "symbol": "Tampon",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.983709439575021e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1002017902269",
+  "entryTime": {
+    "$date": "2026-07-12T16:01:00.961Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:01:00.963Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:10:21.449Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.9428097595048396e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:10:21.448Z"
+  },
+  "pnlPct": -41.081486000000005,
+  "pnlSol": -0.020540743000000004,
+  "solReceived": 0.029459257
+},
+{
+  "_id": {
+    "$oid": "6a53bb0f589852e496f4f5b2"
+  },
+  "mint": "BsfLYA1w1udNGZv4MzkYEmgmgpvjCVwT26CuqQ5vpump",
+  "name": "Stanley",
+  "symbol": "Stanley",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.282907238615633e-8,
+  "solSpent": 0.05,
+  "tokensBought": "538132146380",
+  "entryTime": {
+    "$date": "2026-07-12T16:04:31.348Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:04:31.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:06:46.302Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.1316255449456155e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:06:46.302Z"
+  },
+  "pnlPct": -66.31331200000001,
+  "pnlSol": -0.03315665600000001,
+  "solReceived": 0.016843344
+},
+{
+  "_id": {
+    "$oid": "6a53bbc3589852e496f4f5b3"
+  },
+  "mint": "29wv4RLjRdkhMZkG5FmsWEtLXvrvgXQVSTGpoieWpump",
+  "name": "Just a Pump, no fun",
+  "symbol": "PUMP",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.282583562228241e-8,
+  "solSpent": 0.05,
+  "tokensBought": "517216033954",
+  "entryTime": {
+    "$date": "2026-07-12T16:07:31.132Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:07:31.133Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:08:51.453Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.9876272458998415e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T16:08:51.452Z"
+  },
+  "pnlPct": 105.342626,
+  "pnlSol": 0.052671313,
+  "solReceived": 0.102671313
+},
+{
+  "_id": {
+    "$oid": "6a53bc4a589852e496f4f5b4"
+  },
+  "mint": "G8pffV7BcmzebxCi36Madkpnkoyuo4z8y9piS2uWpump",
+  "name": "Just a Dot With no Pump or Fun",
+  "symbol": ".",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.061275703572046e-7,
+  "solSpent": 0.05,
+  "tokensBought": "470728424426",
+  "entryTime": {
+    "$date": "2026-07-12T16:09:46.079Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:09:46.080Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:11:26.601Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.632991853865031e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:11:26.601Z"
+  },
+  "pnlPct": -47.000814000000005,
+  "pnlSol": -0.023500407000000004,
+  "solReceived": 0.026499593
+},
+{
+  "_id": {
+    "$oid": "6a53bcc2589852e496f4f5b5"
+  },
+  "mint": "dWL3KKoDJF2kUoAJ3h5a6xV7xi2m77RELLX8QS3pump",
+  "name": "I WILL PUMP IT SO HARD",
+  "symbol": "PUMP",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0279098959280408e-7,
+  "solSpent": 0.05,
+  "tokensBought": "488704641707",
+  "entryTime": {
+    "$date": "2026-07-12T16:11:46.387Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:11:46.388Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:12:41.635Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.677127207816449e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:12:41.635Z"
+  },
+  "pnlPct": -44.54722,
+  "pnlSol": -0.022273610000000003,
+  "solReceived": 0.02772639
+},
+{
+  "_id": {
+    "$oid": "6a53bcd0589852e496f4f5b6"
+  },
+  "mint": "F7MsKJ7HwReE5Atns8USP51FiC1LNWTa2FTtcTQrpump",
+  "name": "aircat",
+  "symbol": "aircat",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.366035267221554e-8,
+  "solSpent": 0.05,
+  "tokensBought": "595945184496",
+  "entryTime": {
+    "$date": "2026-07-12T16:12:00.908Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:12:00.909Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:12:11.777Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8414973087216694e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:12:11.776Z"
+  },
+  "pnlPct": -66.15141799999999,
+  "pnlSol": -0.033075709,
+  "solReceived": 0.016924291
+},
+{
+  "_id": {
+    "$oid": "6a53bd2b589852e496f4f5b7"
+  },
+  "mint": "CqrYtdxjPdmkdE3iZCaAgMDdUiy1q3seNyHJKHsopump",
+  "name": "cashcat",
+  "symbol": "cashcat",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.404704995147522e-8,
+  "solSpent": 0.05,
+  "tokensBought": "779817359179",
+  "entryTime": {
+    "$date": "2026-07-12T16:13:31.125Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:13:31.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:14:42.046Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.3033054570513528e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T16:14:42.045Z"
+  },
+  "pnlPct": 102.94959399999999,
+  "pnlSol": 0.051474797,
+  "solReceived": 0.101474797
+},
+{
+  "_id": {
+    "$oid": "6a53be1b589852e496f4f5b8"
+  },
+  "mint": "5d4zDHr6Q9E7PDurb7dWHkNkBB7MT5ubC1Q12Zygpump",
+  "name": "Tim",
+  "symbol": "Tim",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.741679439899201e-8,
+  "solSpent": 0.05,
+  "tokensBought": "512800653988",
+  "entryTime": {
+    "$date": "2026-07-12T16:17:31.164Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:17:31.165Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:32:33.438Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.0336918577921966e-7,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T16:32:33.437Z"
+  },
+  "pnlPct": 5.9182419999999905,
+  "pnlSol": 0.002959120999999995,
+  "solReceived": 0.052959121
+},
+{
+  "_id": {
+    "$oid": "6a53be2a589852e496f4f5b9"
+  },
+  "mint": "7q8hGt4PB5cUd1YTYKSGxUAs7YVXhbCT1uvdPgnBpump",
+  "name": "Alfredio",
+  "symbol": "Alfredio",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.339782761684907e-7,
+  "solSpent": 0.05,
+  "tokensBought": "372910909081",
+  "entryTime": {
+    "$date": "2026-07-12T16:17:46.375Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:17:46.376Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:21:52.554Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.9390335744417855e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:21:52.554Z"
+  },
+  "pnlPct": -78.08785400000001,
+  "pnlSol": -0.039043927000000006,
+  "solReceived": 0.010956073
+},
+{
+  "_id": {
+    "$oid": "6a53be2a589852e496f4f5ba"
+  },
+  "mint": "3LpQk9jxgUj9QrbesNYxpY2pse4hXKeLaH2xvCcgpump",
+  "name": "Onboard",
+  "symbol": "onboard",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.616454394790648e-8,
+  "solSpent": 0.05,
+  "tokensBought": "745278620780",
+  "entryTime": {
+    "$date": "2026-07-12T16:17:46.507Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:17:46.507Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:18:42.194Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8287381160437397e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:18:42.193Z"
+  },
+  "pnlPct": -57.865476,
+  "pnlSol": -0.028932738000000003,
+  "solReceived": 0.021067262
+},
+{
+  "_id": {
+    "$oid": "6a53bf74589852e496f4f5bb"
+  },
+  "mint": "9mESsQdcfMRsWyK3dgFHK3jgDL7QUB7nLs1NqN5ppump",
+  "name": "Energy and Mass",
+  "symbol": "E=MC²",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.223522020030449e-8,
+  "solSpent": 0.05,
+  "tokensBought": "768579506588",
+  "entryTime": {
+    "$date": "2026-07-12T16:23:16.190Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:23:16.191Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:24:12.798Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.727031190779248e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:24:12.797Z"
+  },
+  "pnlPct": -42.756944000000004,
+  "pnlSol": -0.021378472000000003,
+  "solReceived": 0.028621528
+},
+{
+  "_id": {
+    "$oid": "6a53bfdd589852e496f4f5bc"
+  },
+  "mint": "FRW9Xi1Se7EtQyZs3r29dVshguzmcie4RTeRZuHZpump",
+  "name": "foid",
+  "symbol": "foid",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.184220197223457e-8,
+  "solSpent": 0.05,
+  "tokensBought": "695246891512",
+  "entryTime": {
+    "$date": "2026-07-12T16:25:01.284Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:25:01.285Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:25:47.750Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.2874093675843344e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:25:47.750Z"
+  },
+  "pnlPct": -40.431634,
+  "pnlSol": -0.020215817000000004,
+  "solReceived": 0.029784183
+},
+{
+  "_id": {
+    "$oid": "6a53bffb589852e496f4f5bd"
+  },
+  "mint": "ywTphoB8HuoTsJ2borfkN2p33yqNdtkofAWiJmTpump",
+  "name": "The Roaring Bull",
+  "symbol": "BULLISH",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.8219695249642786e-7,
+  "solSpent": 0.05,
+  "tokensBought": "274249246181",
+  "entryTime": {
+    "$date": "2026-07-12T16:25:31.228Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:25:31.228Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:40:34.368Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.7841272571473995e-7,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T16:40:34.367Z"
+  },
+  "pnlPct": 52.58589399999999,
+  "pnlSol": 0.026292946999999997,
+  "solReceived": 0.076292947
+},
+{
+  "_id": {
+    "$oid": "6a53c0a0589852e496f4f5be"
+  },
+  "mint": "G9yWQoXC399KfDrEuUxqc26zCbrUBDnCS4KjtzNopump",
+  "name": "solana 4eva",
+  "symbol": "4EVA",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.955368299377316e-8,
+  "solSpent": 0.05,
+  "tokensBought": "649303689089",
+  "entryTime": {
+    "$date": "2026-07-12T16:28:16.676Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:28:16.677Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:29:58.400Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.4327545071269844e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:29:58.399Z"
+  },
+  "pnlPct": -42.47975,
+  "pnlSol": -0.021239875000000002,
+  "solReceived": 0.028760125
+},
+{
+  "_id": {
+    "$oid": "6a53c118589852e496f4f5bf"
+  },
+  "mint": "394k4k5fvqwdFNysHJ5ppDk7Y95EfYjwMGt5oTRFpump",
+  "name": "Live on Robinhood",
+  "symbol": "Vortex",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 3.3389086319167063e-7,
+  "solSpent": 0.05,
+  "tokensBought": "149677342779",
+  "entryTime": {
+    "$date": "2026-07-12T16:30:16.399Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:30:16.399Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:45:19.708Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.2086807106668064e-7,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T16:45:19.707Z"
+  },
+  "pnlPct": -3.992008000000005,
+  "pnlSol": -0.0019960040000000026,
+  "solReceived": 0.048003996
+},
+{
+  "_id": {
+    "$oid": "6a53c1ae589852e496f4f5c0"
+  },
+  "mint": "4fxiZZGzpG5gqVMWoE4MTmmx5xvEv7dnaJqFmhq5pump",
+  "name": "PrettyUselessMeaninglessPill",
+  "symbol": "PUMP",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.259618906641512e-8,
+  "solSpent": 0.05,
+  "tokensBought": "585174979424",
+  "entryTime": {
+    "$date": "2026-07-12T16:32:46.721Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:32:46.721Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:33:18.512Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.903556691133802e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:33:18.512Z"
+  },
+  "pnlPct": -66.03710000000001,
+  "pnlSol": -0.03301855000000001,
+  "solReceived": 0.01698145
+},
+{
+  "_id": {
+    "$oid": "6a53c1ea589852e496f4f5c1"
+  },
+  "mint": "87faEoBvTXEMWxcEnfMiUWAL1tCkpisELrrRwKCk1wsf",
+  "name": "Flying Shooting Russian",
+  "symbol": "FSR",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.1579888858327907e-8,
+  "solSpent": 0.05,
+  "tokensBought": "968182033764",
+  "entryTime": {
+    "$date": "2026-07-12T16:33:46.551Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:33:46.552Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:35:28.795Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8586489318327153e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:35:28.794Z"
+  },
+  "pnlPct": -44.696606,
+  "pnlSol": -0.022348303000000003,
+  "solReceived": 0.027651697
+},
+{
+  "_id": {
+    "$oid": "6a53c262589852e496f4f5c2"
+  },
+  "mint": "9RqFCpmggxbYHY5yPtZ8N3h6kXJmRgZVHvoZd9KSpump",
+  "name": "ClaudeOS",
+  "symbol": "ClaudeOS",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.65011309864099e-7,
+  "solSpent": 0.05,
+  "tokensBought": "302801797668",
+  "entryTime": {
+    "$date": "2026-07-12T16:35:46.680Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:35:46.681Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:37:03.878Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.3098804406131375e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:37:03.878Z"
+  },
+  "pnlPct": -79.961396,
+  "pnlSol": -0.039980698,
+  "solReceived": 0.010019302
+},
+{
+  "_id": {
+    "$oid": "6a53c307589852e496f4f5c3"
+  },
+  "mint": "9qQLJC22rkanYHy2b7FQbkFp16PfvtpYPLNZK5Uipump",
+  "name": "Foid",
+  "symbol": "Foid",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.184114991287306e-8,
+  "solSpent": 0.05,
+  "tokensBought": "695257067590",
+  "entryTime": {
+    "$date": "2026-07-12T16:38:31.770Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:38:31.771Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:43:59.606Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.290697606585454e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:43:59.606Z"
+  },
+  "pnlPct": -40.385094,
+  "pnlSol": -0.020192547,
+  "solReceived": 0.029807453
+},
+{
+  "_id": {
+    "$oid": "6a53c39d589852e496f4f5c4"
+  },
+  "mint": "2JvtDWqQhkb111i2nUDiXFhT432tWGtUvHu2Xu6cpump",
+  "name": "In Pump We Trust",
+  "symbol": "Pumpism",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.387334540304999e-7,
+  "solSpent": 0.05,
+  "tokensBought": "360133885617",
+  "entryTime": {
+    "$date": "2026-07-12T16:41:01.863Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:41:01.863Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:53:05.425Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.217542030416287e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:53:05.424Z"
+  },
+  "pnlPct": -69.63492,
+  "pnlSol": -0.03481746,
+  "solReceived": 0.01518254
+},
+{
+  "_id": {
+    "$oid": "6a53c46f589852e496f4f5c5"
+  },
+  "mint": "2ZXwqg4MgeVxfbfEvGYZhsQTEWAYR4pvz2uhSY4Cpump",
+  "name": "VOIDINT",
+  "symbol": "VOIDINT",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0506791070235725e-7,
+  "solSpent": 0.05,
+  "tokensBought": "475473899378",
+  "entryTime": {
+    "$date": "2026-07-12T16:44:31.938Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:44:31.939Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:46:49.798Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8739848234340948e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:46:49.798Z"
+  },
+  "pnlPct": -72.682176,
+  "pnlSol": -0.036341088,
+  "solReceived": 0.013658912
+},
+{
+  "_id": {
+    "$oid": "6a53c4c9589852e496f4f5c6"
+  },
+  "mint": "4shsAVigUcTxJWtpztox9H8zREvymAFD9ajn4RhMpump",
+  "name": "ShibeCoin",
+  "symbol": "SHIBE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.581870099401763e-8,
+  "solSpent": 0.05,
+  "tokensBought": "758838218404",
+  "entryTime": {
+    "$date": "2026-07-12T16:46:01.987Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:46:01.988Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:49:05.080Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.947008357811517e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:49:05.080Z"
+  },
+  "pnlPct": -40.147476000000005,
+  "pnlSol": -0.020073738000000004,
+  "solReceived": 0.029926262
+},
+{
+  "_id": {
+    "$oid": "6a53c524589852e496f4f5c7"
+  },
+  "mint": "3n7Wrnpprw9beunev5fVsZkymh4iMvavmRsXR7ibpump",
+  "name": "Solana is home",
+  "symbol": "home",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.3475071082598595e-7,
+  "solSpent": 0.05,
+  "tokensBought": "370774072785",
+  "entryTime": {
+    "$date": "2026-07-12T16:47:32.057Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:47:32.058Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:57:30.808Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.813858377650742e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T16:57:30.808Z"
+  },
+  "pnlPct": 108.43265799999998,
+  "pnlSol": 0.054216328999999994,
+  "solReceived": 0.104216329
+},
+{
+  "_id": {
+    "$oid": "6a53c5c9589852e496f4f5c8"
+  },
+  "mint": "6MTo6dqHTc7YZ2kLLHb1meYHZSsdkzow1kjEoWsLpump",
+  "name": "Pumpfun is the future",
+  "symbol": "FUTURE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.134712144273205e-8,
+  "solSpent": 0.05,
+  "tokensBought": "614049911912",
+  "entryTime": {
+    "$date": "2026-07-12T16:50:17.175Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:50:17.175Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:54:05.436Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.2805303070646134e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:54:05.436Z"
+  },
+  "pnlPct": -47.468012,
+  "pnlSol": -0.023734006000000002,
+  "solReceived": 0.026265994
+},
+{
+  "_id": {
+    "$oid": "6a53c6b9589852e496f4f5c9"
+  },
+  "mint": "DeiQ9NPAP2k1ySzNz5auEqAnLGSHzWbRbxWMZzrRpump",
+  "name": "CASH COW",
+  "symbol": "CASHCOW",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.48029641200095e-8,
+  "solSpent": 0.05,
+  "tokensBought": "667742318384",
+  "entryTime": {
+    "$date": "2026-07-12T16:54:17.203Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:54:17.203Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:03:16.341Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.4839863635295485e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:03:16.340Z"
+  },
+  "pnlPct": -40.16420600000001,
+  "pnlSol": -0.020082103000000004,
+  "solReceived": 0.029917897
+},
+{
+  "_id": {
+    "$oid": "6a53c704589852e496f4f5ca"
+  },
+  "mint": "E72iARePc77zvGB49tp51bPJGsb8K9z5vaa4nnjnpump",
+  "name": "Sam Catman",
+  "symbol": "CATMAN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.7761943278306275e-7,
+  "solSpent": 0.05,
+  "tokensBought": "281314711304",
+  "entryTime": {
+    "$date": "2026-07-12T16:55:32.280Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:55:32.280Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T16:57:05.769Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.063650622946426e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T16:57:05.768Z"
+  },
+  "pnlPct": -82.767728,
+  "pnlSol": -0.041383864000000006,
+  "solReceived": 0.008616136
+},
+{
+  "_id": {
+    "$oid": "6a53c7d6589852e496f4f5cb"
+  },
+  "mint": "BVvnSnQZdb6giojJMJadpvZzMtdZciaxUiMZTn92pump",
+  "name": "Klimo",
+  "symbol": "Klimo",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.3373543145279607e-7,
+  "solSpent": 0.05,
+  "tokensBought": "373587804857",
+  "entryTime": {
+    "$date": "2026-07-12T16:59:02.398Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T16:59:02.399Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:10:22.158Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.782404851261458e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T17:10:22.158Z"
+  },
+  "pnlPct": 107.66641399999999,
+  "pnlSol": 0.053833206999999994,
+  "solReceived": 0.103833207
+},
+{
+  "_id": {
+    "$oid": "6a53c8c6589852e496f4f5cc"
+  },
+  "mint": "7paWw63Nk1Ta6HRtME3iprQWqs5wSQo8r6n4nYNEpump",
+  "name": "Elon Dogman",
+  "symbol": "Dogman",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.487801239397524e-8,
+  "solSpent": 0.05,
+  "tokensBought": "738864836058",
+  "entryTime": {
+    "$date": "2026-07-12T17:03:02.645Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:03:02.645Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:18:07.726Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 7.660666521909137e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T17:18:07.726Z"
+  },
+  "pnlPct": 13.075058,
+  "pnlSol": 0.006537529,
+  "solReceived": 0.056537529
+},
+{
+  "_id": {
+    "$oid": "6a53c8d5589852e496f4f5cd"
+  },
+  "mint": "EbqhQzLDQPfCSY96saxfkc3wY3eNa5ZqxHRYRSogpump",
+  "name": "Sam A",
+  "symbol": "SAM",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.00830461194962e-8,
+  "solSpent": 0.05,
+  "tokensBought": "623737630646",
+  "entryTime": {
+    "$date": "2026-07-12T17:03:17.523Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:03:17.523Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:03:21.296Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.278042139174613e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:03:21.296Z"
+  },
+  "pnlPct": -59.132958,
+  "pnlSol": -0.029566479000000003,
+  "solReceived": 0.020433521
+},
+{
+  "_id": {
+    "$oid": "6a53c8f3589852e496f4f5ce"
+  },
+  "mint": "JAFYYHznV7xPChZA8ct1h99pQNTSErtPkdJmbbZEpump",
+  "name": "Elon Dogman",
+  "symbol": "Dogman",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.516401700338328e-8,
+  "solSpent": 0.05,
+  "tokensBought": "586542294755",
+  "entryTime": {
+    "$date": "2026-07-12T17:03:47.423Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:03:47.423Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:03:51.415Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8854410862513384e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:03:51.415Z"
+  },
+  "pnlPct": -66.17012,
+  "pnlSol": -0.03308506,
+  "solReceived": 0.01691494
+},
+{
+  "_id": {
+    "$oid": "6a53c93e589852e496f4f5cf"
+  },
+  "mint": "aNM35husY4h11AgD6F5Wqd9BgoaWMyJQBBSGBndpump",
+  "name": "dogwifhood ",
+  "symbol": "WOOD",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.7542059622161025e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1050357854399",
+  "entryTime": {
+    "$date": "2026-07-12T17:05:02.531Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:05:02.532Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:17:42.752Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.802292006030661e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:17:42.751Z"
+  },
+  "pnlPct": -41.189446000000004,
+  "pnlSol": -0.020594723000000002,
+  "solReceived": 0.029405277
+},
+{
+  "_id": {
+    "$oid": "6a53cb1f589852e496f4f5d0"
+  },
+  "mint": "4uDJBM2XDLpZLD4R5DC2Xh5y3oX1DHDNN2LJPyvSpump",
+  "name": "Elon Chadman",
+  "symbol": "Chadlon",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.744974301019818e-8,
+  "solSpent": 0.05,
+  "tokensBought": "740498078334",
+  "entryTime": {
+    "$date": "2026-07-12T17:13:03.017Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:13:03.018Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:13:57.324Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.3675769692506535e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T17:13:57.323Z"
+  },
+  "pnlPct": 102.228962,
+  "pnlSol": 0.051114481,
+  "solReceived": 0.101114481
+},
+{
+  "_id": {
+    "$oid": "6a53cbe1589852e496f4f5d1"
+  },
+  "mint": "AYm57gcc7zaV8tienAdjhAwHfB6W76D9zjT64XWupump",
+  "name": "Scamlon mesk",
+  "symbol": "Scamlon",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.846416327642188e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1030385787834",
+  "entryTime": {
+    "$date": "2026-07-12T17:16:17.944Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:16:17.945Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:27:03.451Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.825929446290321e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:27:03.451Z"
+  },
+  "pnlPct": -41.820216,
+  "pnlSol": -0.020910108000000004,
+  "solReceived": 0.029089892
+},
+{
+  "_id": {
+    "$oid": "6a53cc4b589852e496f4f5d2"
+  },
+  "mint": "5FAKLh3nkzyMA2VhRZrgesGicFH37oiebtNJuNJZpump",
+  "name": "Scamlon mesk",
+  "symbol": "Scamlon",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.509670488204853e-8,
+  "solSpent": 0.05,
+  "tokensBought": "652395707885",
+  "entryTime": {
+    "$date": "2026-07-12T17:18:03.178Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:18:03.178Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:21:08.005Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.410422867682912e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:21:08.005Z"
+  },
+  "pnlPct": -42.497092,
+  "pnlSol": -0.021248546000000004,
+  "solReceived": 0.028751454
+},
+{
+  "_id": {
+    "$oid": "6a53cc68589852e496f4f5d3"
+  },
+  "mint": "7eHrgq5gYjBGNR1H9sx2vYviQSAxUHX4aPffbv9Qpump",
+  "name": "Cia",
+  "symbol": "CIA",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.436851694400452e-8,
+  "solSpent": 0.05,
+  "tokensBought": "579065346571",
+  "entryTime": {
+    "$date": "2026-07-12T17:18:32.957Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:18:32.957Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:20:17.900Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.9695467729897523e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T17:20:17.900Z"
+  },
+  "pnlPct": 127.773006,
+  "pnlSol": 0.063886503,
+  "solReceived": 0.113886503
+},
+{
+  "_id": {
+    "$oid": "6a53ccf0589852e496f4f5d4"
+  },
+  "mint": "BACeh3dehpymsteLxXmiFy449XWaxkMvgRNRe6Ngpump",
+  "name": "Trenches Is Home",
+  "symbol": "HOME",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.97380277551093e-8,
+  "solSpent": 0.05,
+  "tokensBought": "626435148275",
+  "entryTime": {
+    "$date": "2026-07-12T17:20:48.191Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:20:48.192Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:21:38.001Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.4821600033535795e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:21:38.001Z"
+  },
+  "pnlPct": -43.885828000000004,
+  "pnlSol": -0.021942914000000004,
+  "solReceived": 0.028057086
+},
+{
+  "_id": {
+    "$oid": "6a53ce1c589852e496f4f5d5"
+  },
+  "mint": "2ZcewqmsDW1r5i2qN6PLo8vHf8KozbAH5c9s7QkBpump",
+  "name": "Control Beats Energy",
+  "symbol": "CBE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.898438034475582e-8,
+  "solSpent": 0.05,
+  "tokensBought": "729799820947",
+  "entryTime": {
+    "$date": "2026-07-12T17:25:48.729Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:25:48.730Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:25:58.387Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.9702218202431484e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:25:58.387Z"
+  },
+  "pnlPct": -56.677022,
+  "pnlSol": -0.028338511000000004,
+  "solReceived": 0.021661489
+},
+{
+  "_id": {
+    "$oid": "6a53ce94589852e496f4f5d6"
+  },
+  "mint": "HSPCjzibnB2LbAeVrPSwaKip1fmsz5tM1kknkmSipump",
+  "name": "Dute",
+  "symbol": "DUTEC",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.777992353177266e-8,
+  "solSpent": 0.05,
+  "tokensBought": "736892770608",
+  "entryTime": {
+    "$date": "2026-07-12T17:27:48.326Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:27:48.327Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:28:53.926Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.0592313668225355e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:28:53.925Z"
+  },
+  "pnlPct": -54.945856000000006,
+  "pnlSol": -0.027472928000000004,
+  "solReceived": 0.022527072
+},
+{
+  "_id": {
+    "$oid": "6a53cf57589852e496f4f5d7"
+  },
+  "mint": "7LJbRVx69nC9c9syTx6cXEgyacH5FSh6Q7xbBLL5pump",
+  "name": "Scam Musk",
+  "symbol": "MUSK",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.559531227992266e-8,
+  "solSpent": 0.05,
+  "tokensBought": "583588246252",
+  "entryTime": {
+    "$date": "2026-07-12T17:31:03.308Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:31:03.308Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:31:39.022Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.3706603976197704e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:31:39.021Z"
+  },
+  "pnlPct": -60.681923999999995,
+  "pnlSol": -0.030340962000000003,
+  "solReceived": 0.019659038
+},
+{
+  "_id": {
+    "$oid": "6a53cf93589852e496f4f5d8"
+  },
+  "mint": "8o6KqQADqG9Zy2wt1h9vEkPa4UFahXQJqh33bSTapump",
+  "name": "Bring Back Bagworking ",
+  "symbol": "BBB",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.588900675448398e-8,
+  "solSpent": 0.05,
+  "tokensBought": "893576956513",
+  "entryTime": {
+    "$date": "2026-07-12T17:32:03.289Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:32:03.291Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:43:40.175Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.3213534491536593e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:43:40.174Z"
+  },
+  "pnlPct": -40.696130000000004,
+  "pnlSol": -0.020348065000000002,
+  "solReceived": 0.029651935
+},
+{
+  "_id": {
+    "$oid": "6a53cfc0589852e496f4f5d9"
+  },
+  "mint": "6RWMK8zP1SKwPtwbSxcdspRzAthXb6yYnUQTSJLRpump",
+  "name": "PUMPCAT",
+  "symbol": "PUMPCAT",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.17931240471913e-8,
+  "solSpent": 0.05,
+  "tokensBought": "544202538206",
+  "entryTime": {
+    "$date": "2026-07-12T17:32:48.370Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:32:48.371Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:33:54.186Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.214785637670501e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:33:54.185Z"
+  },
+  "pnlPct": -65.029128,
+  "pnlSol": -0.032514564,
+  "solReceived": 0.017485436
+},
+{
+  "_id": {
+    "$oid": "6a53cfc0589852e496f4f5da"
+  },
+  "mint": "CVfSztNYkKpJ162fxjDDnuJyRWrDtWGHn3wjmXsQpump",
+  "name": "first meme from space",
+  "symbol": "spacecat",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.714199752605337e-8,
+  "solSpent": 0.05,
+  "tokensBought": "740741336656",
+  "entryTime": {
+    "$date": "2026-07-12T17:32:48.428Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:32:48.428Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:34:19.148Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.177887453248066e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:34:19.148Z"
+  },
+  "pnlPct": -52.954772000000006,
+  "pnlSol": -0.026477386000000002,
+  "solReceived": 0.023522614
+},
+{
+  "_id": {
+    "$oid": "6a53d038589852e496f4f5db"
+  },
+  "mint": "9Fb6v4U2Tc2b8xBbMZEGC2pKMt7o6KYUg5cebPyBpump",
+  "name": "Vlad Asshole",
+  "symbol": "ASSHOLE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.983303446219216e-8,
+  "solSpent": 0.05,
+  "tokensBought": "890763358764",
+  "entryTime": {
+    "$date": "2026-07-12T17:34:48.609Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:34:48.610Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:36:29.547Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.2936356876760236e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:36:29.547Z"
+  },
+  "pnlPct": -41.37582200000001,
+  "pnlSol": -0.020687911000000003,
+  "solReceived": 0.029312089
+},
+{
+  "_id": {
+    "$oid": "6a53d047589852e496f4f5dc"
+  },
+  "mint": "99dJTn16MU3T4SYQzVdwaGFLzsN2bKfQxCXsB82Rpump",
+  "name": "Vlad Asshole",
+  "symbol": "VLASSHOLE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.754470145041826e-8,
+  "solSpent": 0.05,
+  "tokensBought": "570045346409",
+  "entryTime": {
+    "$date": "2026-07-12T17:35:03.554Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:35:03.555Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:36:19.375Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.999073693471153e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:36:19.374Z"
+  },
+  "pnlPct": -54.435882,
+  "pnlSol": -0.027217941000000002,
+  "solReceived": 0.022782059
+},
+{
+  "_id": {
+    "$oid": "6a53d0ce589852e496f4f5dd"
+  },
+  "mint": "Cp7Sw8zjpTGXT8jZusH2pMtvh3wLbTokZKBqmAYzpump",
+  "name": "The Black Altman",
+  "symbol": "SCAMSEM",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.409508585114973e-7,
+  "solSpent": 0.05,
+  "tokensBought": "354470440142",
+  "entryTime": {
+    "$date": "2026-07-12T17:37:18.566Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:37:18.567Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:45:10.219Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8782593322620853e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:45:10.219Z"
+  },
+  "pnlPct": -79.60168,
+  "pnlSol": -0.039800840000000004,
+  "solReceived": 0.01019916
+},
+{
+  "_id": {
+    "$oid": "6a53d0ce589852e496f4f5de"
+  },
+  "mint": "UUnKqLEsKksuu5536Shi1us1nEEaZRRJDgDMQrZpump",
+  "name": "Vlad Tenev",
+  "symbol": "VLASSHOLE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.739442102557604e-8,
+  "solSpent": 0.05,
+  "tokensBought": "512918401617",
+  "entryTime": {
+    "$date": "2026-07-12T17:37:18.617Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:37:18.618Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:38:19.544Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.083873047968549e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:38:19.544Z"
+  },
+  "pnlPct": -68.38036799999999,
+  "pnlSol": -0.034190184,
+  "solReceived": 0.015809816
+},
+{
+  "_id": {
+    "$oid": "6a53d155589852e496f4f5df"
+  },
+  "mint": "EMcUpnPMnrq8GUWEzXeLJP63bG8gbXxQJc67XoFGpump",
+  "name": "Hula Hula",
+  "symbol": "Hula",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.2762114532867695e-7,
+  "solSpent": 0.05,
+  "tokensBought": "391479213434",
+  "entryTime": {
+    "$date": "2026-07-12T17:39:33.727Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:39:33.727Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:40:49.907Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.1656808640107486e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:40:49.906Z"
+  },
+  "pnlPct": -59.574912000000005,
+  "pnlSol": -0.029787456000000004,
+  "solReceived": 0.020212544
+},
+{
+  "_id": {
+    "$oid": "6a53d1fa589852e496f4f5e0"
+  },
+  "mint": "6GtN8WBxZgoqDuwt5HTig9FJcg1856fgkWQMfEtMpump",
+  "name": "Elongate",
+  "symbol": "Elongate",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1771719352858884e-7,
+  "solSpent": 0.05,
+  "tokensBought": "424402068871",
+  "entryTime": {
+    "$date": "2026-07-12T17:42:18.658Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:42:18.658Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:44:35.114Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.755481624369175e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:44:35.113Z"
+  },
+  "pnlPct": -51.17494,
+  "pnlSol": -0.02558747,
+  "solReceived": 0.02441253
+},
+{
+  "_id": {
+    "$oid": "6a53d281589852e496f4f5e1"
+  },
+  "mint": "5K769zCzEHstD1HLpsVRqUuvmyzDatFuqYVS8ZJZpump",
+  "name": "rubenhood",
+  "symbol": "rubenhood",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.240266511936585e-8,
+  "solSpent": 0.05,
+  "tokensBought": "952989775709",
+  "entryTime": {
+    "$date": "2026-07-12T17:44:33.754Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:44:33.755Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:45:30.344Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.1487845248191019e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T17:45:30.343Z"
+  },
+  "pnlPct": 118.56250199999998,
+  "pnlSol": 0.05928125099999999,
+  "solReceived": 0.109281251
+},
+{
+  "_id": {
+    "$oid": "6a53d353589852e496f4f5e2"
+  },
+  "mint": "7mki412wXATW1T3m9YVw6Msxu1JcJtDuT72Ft4Qfpump",
+  "name": "PUMPCAT",
+  "symbol": "PUMPCAT",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 2.47317832027242e-7,
+  "solSpent": 0.05,
+  "tokensBought": "202055777120",
+  "entryTime": {
+    "$date": "2026-07-12T17:48:03.856Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:48:03.856Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:51:10.801Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 0,
+  "exitReason": "graduated",
+  "exitTime": {
+    "$date": "2026-07-12T17:51:10.801Z"
+  },
+  "solReceived": 0.05
+},
+{
+  "_id": {
+    "$oid": "6a53d381589852e496f4f5e3"
+  },
+  "mint": "CzQhDenQdyR2xRb6B5XYktQvWWMBcxNPtvKe7c2Bpump",
+  "name": "Scam Tenev",
+  "symbol": "Tenev",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.784641660522113e-8,
+  "solSpent": 0.05,
+  "tokensBought": "863357403025",
+  "entryTime": {
+    "$date": "2026-07-12T17:48:49.106Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:48:49.107Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:49:10.611Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.394513516276359e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:49:10.610Z"
+  },
+  "pnlPct": -41.438352,
+  "pnlSol": -0.020719176000000002,
+  "solReceived": 0.029280824
+},
+{
+  "_id": {
+    "$oid": "6a53d39e589852e496f4f5e4"
+  },
+  "mint": "9tW6nJ2F4hC89AdAzVscAXNsxGB3Wwhcs67MEnjPpump",
+  "name": "Liquititty",
+  "symbol": "Liquititty",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.3375100725272543e-7,
+  "solSpent": 0.05,
+  "tokensBought": "371863865648",
+  "entryTime": {
+    "$date": "2026-07-12T17:49:18.857Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:49:18.857Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:49:35.589Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 7.692363408624687e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:49:35.588Z"
+  },
+  "pnlPct": -42.82262800000001,
+  "pnlSol": -0.021411314000000004,
+  "solReceived": 0.028588686
+},
+{
+  "_id": {
+    "$oid": "6a53d3da589852e496f4f5e5"
+  },
+  "mint": "C3hW7rQKbjTPc2MLNXfa5yFurroM5BxVHVH2Uxxppump",
+  "name": "Xiuying",
+  "symbol": "El Gato",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.606840835350525e-8,
+  "solSpent": 0.05,
+  "tokensBought": "519994919034",
+  "entryTime": {
+    "$date": "2026-07-12T17:50:18.901Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:50:18.901Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:51:15.808Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.4783521592899014e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:51:15.808Z"
+  },
+  "pnlPct": -43.064316000000005,
+  "pnlSol": -0.021532158000000003,
+  "solReceived": 0.028467842
+},
+{
+  "_id": {
+    "$oid": "6a53d416589852e496f4f5e6"
+  },
+  "mint": "EdEbvEeTB5yVJfCYjwLxLcNkh8YTdekZiRXtS66Qpump",
+  "name": "PvP",
+  "symbol": "PVP",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.151045001503241e-8,
+  "solSpent": 0.05,
+  "tokensBought": "605794928473",
+  "entryTime": {
+    "$date": "2026-07-12T17:51:18.993Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:51:18.993Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:51:55.865Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.7395199207864507e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T17:51:55.865Z"
+  },
+  "pnlPct": 110.46208599999999,
+  "pnlSol": 0.055231042999999994,
+  "solReceived": 0.105231043
+},
+{
+  "_id": {
+    "$oid": "6a53d444589852e496f4f5e7"
+  },
+  "mint": "HWgHJMbSXuvkLU5ipN35BxT2i4ZYayagd9c1Fzi6pump",
+  "name": "Robbing the Hood",
+  "symbol": "robbinghood",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.927428341488866e-8,
+  "solSpent": 0.05,
+  "tokensBought": "725942738429",
+  "entryTime": {
+    "$date": "2026-07-12T17:52:04.133Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:52:04.134Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:54:11.110Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.939813711236874e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:54:11.110Z"
+  },
+  "pnlPct": -57.346862,
+  "pnlSol": -0.028673431000000003,
+  "solReceived": 0.021326569
+},
+{
+  "_id": {
+    "$oid": "6a53d462589852e496f4f5e8"
+  },
+  "mint": "9gwWth3jCiwD5UZLvNc35obMbrj7mox22aCuAoGxpump",
+  "name": "Elon Muskrat",
+  "symbol": "MUSKRAT",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.081952252088335e-8,
+  "solSpent": 0.05,
+  "tokensBought": "821176498282",
+  "entryTime": {
+    "$date": "2026-07-12T17:52:34.264Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:52:34.264Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:53:20.947Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.2238229803749006e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T17:53:20.946Z"
+  },
+  "pnlPct": 100.67362399999998,
+  "pnlSol": 0.050336811999999995,
+  "solReceived": 0.100336812
+},
+{
+  "_id": {
+    "$oid": "6a53d507589852e496f4f5e9"
+  },
+  "mint": "3tUh7eRGjssija1r62u3yewH2ivupFhhH3ZHLTX7pump",
+  "name": "1",
+  "symbol": "1",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.802289369539063e-8,
+  "solSpent": 0.05,
+  "tokensBought": "734262075565",
+  "entryTime": {
+    "$date": "2026-07-12T17:55:19.165Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:55:19.166Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:55:26.226Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8720270544770506e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:55:26.225Z"
+  },
+  "pnlPct": -57.85282000000001,
+  "pnlSol": -0.028926410000000003,
+  "solReceived": 0.02107359
+},
+{
+  "_id": {
+    "$oid": "6a53d516589852e496f4f5ea"
+  },
+  "mint": "GU3Vz76cg3RWHVjxJ9GTfqbzS9tRWZwm12Ao7eH7pump",
+  "name": "The Flying Soldier",
+  "symbol": "SOLDIER",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0109355089985963e-7,
+  "solSpent": 0.05,
+  "tokensBought": "494158265789",
+  "entryTime": {
+    "$date": "2026-07-12T17:55:34.180Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:55:34.180Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:10:37.647Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 7.934422238130247e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T18:10:37.647Z"
+  },
+  "pnlPct": -21.643584000000008,
+  "pnlSol": -0.010821792000000004,
+  "solReceived": 0.039178208
+},
+{
+  "_id": {
+    "$oid": "6a53d543589852e496f4f5eb"
+  },
+  "mint": "4tnn5Bv4H8iryJBwVx4gemzZYeBoX1FWyvNyA8JNpump",
+  "name": "vladasshole",
+  "symbol": "assholes",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.13134485375237e-8,
+  "solSpent": 0.05,
+  "tokensBought": "660714550379",
+  "entryTime": {
+    "$date": "2026-07-12T17:56:19.510Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:56:19.511Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:58:21.459Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.137486059333434e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T17:58:21.459Z"
+  },
+  "pnlPct": -45.366978,
+  "pnlSol": -0.022683489,
+  "solReceived": 0.027316511
+},
+{
+  "_id": {
+    "$oid": "6a53d5ca589852e496f4f5ec"
+  },
+  "mint": "Am5hoAXc43m53j3zonKoWjo76MkXaxEicnWv9ugDpump",
+  "name": "We Are Staying",
+  "symbol": "STAYING",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.203745897530782e-8,
+  "solSpent": 0.05,
+  "tokensBought": "959673903334",
+  "entryTime": {
+    "$date": "2026-07-12T17:58:34.248Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:58:34.249Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T17:59:16.606Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.0917238924564347e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T17:59:16.606Z"
+  },
+  "pnlPct": 109.17011199999997,
+  "pnlSol": 0.05458505599999999,
+  "solReceived": 0.104585056
+},
+{
+  "_id": {
+    "$oid": "6a53d5e8589852e496f4f5ed"
+  },
+  "mint": "QYSBCJeQSn2dpgFBynsA2MDWVTSSxii3kfXKgLxpump",
+  "name": "The Michi Bull",
+  "symbol": "ANSEM",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 2.048596646883671e-7,
+  "solSpent": 0.05,
+  "tokensBought": "243919334534",
+  "entryTime": {
+    "$date": "2026-07-12T17:59:04.492Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T17:59:04.492Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:03:12.837Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.816405133133536e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:03:12.837Z"
+  },
+  "pnlPct": -86.26362,
+  "pnlSol": -0.04313181000000001,
+  "solReceived": 0.00686819
+},
+{
+  "_id": {
+    "$oid": "6a53d651589852e496f4f5ee"
+  },
+  "mint": "9W4u1imGpymuzMhBZJfMm7TUHovWcvTXex2L2s3upump",
+  "name": "Dogelon Musk",
+  "symbol": "Dogelon",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.102140940838486e-8,
+  "solSpent": 0.05,
+  "tokensBought": "701409099627",
+  "entryTime": {
+    "$date": "2026-07-12T18:00:49.261Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:00:49.262Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:04:12.099Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.4409055046733833e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T18:04:12.098Z"
+  },
+  "pnlPct": 101.83332999999999,
+  "pnlSol": 0.050916665,
+  "solReceived": 0.100916665
+},
+{
+  "_id": {
+    "$oid": "6a53d6f6589852e496f4f5ef"
+  },
+  "mint": "63Z9WBm57eJ892xCLwpYokXL8ksP6AB3ktLVuAbvpump",
+  "name": "Deep Dive",
+  "symbol": "FISH",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1318729788834376e-7,
+  "solSpent": 0.05,
+  "tokensBought": "441380066644",
+  "entryTime": {
+    "$date": "2026-07-12T18:03:34.559Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:03:34.559Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:03:51.998Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.032480941292943e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:03:51.998Z"
+  },
+  "pnlPct": -73.24193000000001,
+  "pnlSol": -0.036620965000000005,
+  "solReceived": 0.013379035
+},
+{
+  "_id": {
+    "$oid": "6a53d75f589852e496f4f5f0"
+  },
+  "mint": "3zAqKqTFLgZb8Ce1scu37DANvsvLcZBmBcP3TBn6pump",
+  "name": "Suck My Nuts Robinhood",
+  "symbol": "SUCK",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.2896502712780598e-7,
+  "solSpent": 0.05,
+  "tokensBought": "378754356920",
+  "entryTime": {
+    "$date": "2026-07-12T18:05:19.516Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:05:19.516Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:13:28.004Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.686902495218787e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:13:28.004Z"
+  },
+  "pnlPct": -56.942894,
+  "pnlSol": -0.028471447000000004,
+  "solReceived": 0.021528553
+},
+{
+  "_id": {
+    "$oid": "6a53d822589852e496f4f5f1"
+  },
+  "mint": "2MhCG7avStmPB6yKEW21Fxy7FVNTKbveGPYvX5hupump",
+  "name": "The Girl Bull",
+  "symbol": "CALE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.410107758943016e-8,
+  "solSpent": 0.05,
+  "tokensBought": "593951934761",
+  "entryTime": {
+    "$date": "2026-07-12T18:08:34.482Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:08:34.483Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:12:27.899Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.767363266570962e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T18:12:27.899Z"
+  },
+  "pnlPct": 109.65398599999997,
+  "pnlSol": 0.05482699299999999,
+  "solReceived": 0.104826993
+},
+{
+  "_id": {
+    "$oid": "6a53d8c7589852e496f4f5f2"
+  },
+  "mint": "xu7dNJHTxoyuruHiWcwmkJLk9GGsYGXFumid6Etpump",
+  "name": "Mr Fresh",
+  "symbol": "Suscat",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.7235522857882586e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1057169820970",
+  "entryTime": {
+    "$date": "2026-07-12T18:11:19.555Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:11:19.556Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:18:43.531Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8256919977954373e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:18:43.531Z"
+  },
+  "pnlPct": -40.31439,
+  "pnlSol": -0.020157195000000003,
+  "solReceived": 0.029842805
+},
+{
+  "_id": {
+    "$oid": "6a53d921589852e496f4f5f3"
+  },
+  "mint": "qwi9wGhWUM1QT7xMVVoAfo8buUaK3RB112ZvTcepump",
+  "name": "this hasn’t ripped yet",
+  "symbol": "early",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.615434529731117e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1081918165237",
+  "entryTime": {
+    "$date": "2026-07-12T18:12:49.634Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:12:49.635Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:27:54.512Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8058681812440986e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T18:27:54.512Z"
+  },
+  "pnlPct": -39.34687,
+  "pnlSol": -0.019673435000000003,
+  "solReceived": 0.030326565
+},
+{
+  "_id": {
+    "$oid": "6a53da21589852e496f4f5f4"
+  },
+  "mint": "7iBGrxgvyR88QUWmuwKFBnnQJ9ZZvCowpL4oN7hZpump",
+  "name": "Cubix",
+  "symbol": "CUBIX ",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 2.702889899030409e-7,
+  "solSpent": 0.05,
+  "tokensBought": "184888080317",
+  "entryTime": {
+    "$date": "2026-07-12T18:17:05.034Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:17:05.035Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:23:09.039Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 0,
+  "exitReason": "graduated",
+  "exitTime": {
+    "$date": "2026-07-12T18:23:09.038Z"
+  },
+  "solReceived": 0.05
+},
+{
+  "_id": {
+    "$oid": "6a53dab7589852e496f4f5f5"
+  },
+  "mint": "BdYp6CydDQay84P92McAnCixReToms65kuvoAre9pump",
+  "name": "The Charging Bison",
+  "symbol": "BISON",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 2.2594584831884452e-7,
+  "solSpent": 0.05,
+  "tokensBought": "221162297941",
+  "entryTime": {
+    "$date": "2026-07-12T18:19:35.018Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:19:35.019Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:33:44.975Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 0,
+  "exitReason": "graduated",
+  "exitTime": {
+    "$date": "2026-07-12T18:33:44.975Z"
+  },
+  "solReceived": 0.05
+},
+{
+  "_id": {
+    "$oid": "6a53dc10589852e496f4f5f6"
+  },
+  "mint": "FQLXGsQKfEQ2TBpojdAE1iXdkTbSeRrwuRMinKnkpump",
+  "name": "MEN",
+  "symbol": "MEN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.873723135868945e-8,
+  "solSpent": 0.05,
+  "tokensBought": "697358408554",
+  "entryTime": {
+    "$date": "2026-07-12T18:25:20.346Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:25:20.347Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:27:29.481Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.426260609942265e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:27:29.481Z"
+  },
+  "pnlPct": -52.247721999999996,
+  "pnlSol": -0.026123861,
+  "solReceived": 0.023876139
+},
+{
+  "_id": {
+    "$oid": "6a53dce2589852e496f4f5f7"
+  },
+  "mint": "3aFoG9MG3jLwpTnrV2eYTsrerHZsAUedRURj6TVLpump",
+  "name": "BULLMAN",
+  "symbol": "BULLMAN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 2.46410455691568e-7,
+  "solSpent": 0.05,
+  "tokensBought": "202799613850",
+  "entryTime": {
+    "$date": "2026-07-12T18:28:50.158Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:28:50.159Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:33:14.927Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.660530694038686e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:33:14.927Z"
+  },
+  "pnlPct": -72.99281599999999,
+  "pnlSol": -0.036496408,
+  "solReceived": 0.013503592
+},
+{
+  "_id": {
+    "$oid": "6a53dd00589852e496f4f5f8"
+  },
+  "mint": "7o7fvFwcNFgVs6JHxbwHtffD5cLGjtB42z1wSYUfpump",
+  "name": "The Angry Bison",
+  "symbol": "BISON",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.412758564072063e-8,
+  "solSpent": 0.05,
+  "tokensBought": "922638223648",
+  "entryTime": {
+    "$date": "2026-07-12T18:29:20.610Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:29:20.611Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:37:00.330Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.242475820744351e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:37:00.329Z"
+  },
+  "pnlPct": -40.222710000000006,
+  "pnlSol": -0.020111355000000004,
+  "solReceived": 0.029888645
+},
+{
+  "_id": {
+    "$oid": "6a53de4a589852e496f4f5f9"
+  },
+  "mint": "Comdndt49uPtXhFYbKqRXh9atpGCQ2PyXmmYqsHdpump",
+  "name": "Pope Francis Holding Things",
+  "symbol": "Things",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.744946433978429e-8,
+  "solSpent": 0.05,
+  "tokensBought": "745951039445",
+  "entryTime": {
+    "$date": "2026-07-12T18:34:50.679Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:34:50.680Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:35:55.174Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.3034895463762616e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:35:55.174Z"
+  },
+  "pnlPct": -50.752386,
+  "pnlSol": -0.025376193000000002,
+  "solReceived": 0.024623807
+},
+{
+  "_id": {
+    "$oid": "6a53dec2589852e496f4f5fa"
+  },
+  "mint": "BCmy8v7hWW8QZ6jQdWkNVwQoFPbzeg7gcsxvR1jSpump",
+  "name": "In a World Full of Sheep",
+  "symbol": "1%",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.311117419177105e-8,
+  "solSpent": 0.05,
+  "tokensBought": "554816376144",
+  "entryTime": {
+    "$date": "2026-07-12T18:36:50.704Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:36:50.705Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:37:40.355Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.8981308353376654e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T18:37:40.355Z"
+  },
+  "pnlPct": 110.33943399999997,
+  "pnlSol": 0.05516971699999999,
+  "solReceived": 0.105169717
+},
+{
+  "_id": {
+    "$oid": "6a53df0e589852e496f4f5fb"
+  },
+  "mint": "32FyxgEZ44wxi7mWBUcFt9rtzUAWqR2Km4Xm9VVgpump",
+  "name": "Hold On Dear Lord",
+  "symbol": "HODL",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.47115723825826e-8,
+  "solSpent": 0.05,
+  "tokensBought": "673623788849",
+  "entryTime": {
+    "$date": "2026-07-12T18:38:06.136Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:38:06.137Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:42:55.846Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.4975665161209924e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T18:42:55.846Z"
+  },
+  "pnlPct": 101.46656599999999,
+  "pnlSol": 0.050733283000000004,
+  "solReceived": 0.100733283
+},
+{
+  "_id": {
+    "$oid": "6a53df49589852e496f4f5fc"
+  },
+  "mint": "3Y1XxCkisYFKPRFc9VXdMYmUPySsu4GjTCnUzB83pump",
+  "name": "ASNEM COW",
+  "symbol": "ASNEMCOW",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.894557440179809e-7,
+  "solSpent": 0.05,
+  "tokensBought": "263745012310",
+  "entryTime": {
+    "$date": "2026-07-12T18:39:05.511Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:39:05.512Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:40:55.613Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8240180382676484e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:40:55.613Z"
+  },
+  "pnlPct": -85.10726399999999,
+  "pnlSol": -0.042553632,
+  "solReceived": 0.007446368
+},
+{
+  "_id": {
+    "$oid": "6a53df85589852e496f4f5fd"
+  },
+  "mint": "4KRtLFgvasLsg7hJzq7AN3BvavwC1MdFk1PSXpgopump",
+  "name": "RIBBIT SOLANA THE FROG",
+  "symbol": "RIBBIT",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 2.5694939944851826e-7,
+  "solSpent": 0.05,
+  "tokensBought": "194483919464",
+  "entryTime": {
+    "$date": "2026-07-12T18:40:05.551Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:40:05.552Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:40:20.518Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.051251014821955e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:40:20.518Z"
+  },
+  "pnlPct": -88.13386000000001,
+  "pnlSol": -0.044066930000000004,
+  "solReceived": 0.00593307
+},
+{
+  "_id": {
+    "$oid": "6a53dfa3589852e496f4f5fe"
+  },
+  "mint": "BjPAtgyiKEusn9uMhKRUCZAfEGvMDNzDCg6CBr8ypump",
+  "name": "ROBIN",
+  "symbol": "RBN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1991005085064672e-7,
+  "solSpent": 0.05,
+  "tokensBought": "416643914188",
+  "entryTime": {
+    "$date": "2026-07-12T18:40:35.623Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:40:35.623Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:48:21.267Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.409700666559216e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T18:48:21.267Z"
+  },
+  "pnlPct": 100.56878599999999,
+  "pnlSol": 0.050284393,
+  "solReceived": 0.100284393
+},
+{
+  "_id": {
+    "$oid": "6a53e057589852e496f4f5ff"
+  },
+  "mint": "2qcFZojkARtswSGy3pc1V1Xp1eZeZjbktLTbJBWgpump",
+  "name": "Nigga Tits Token",
+  "symbol": "NiggaTits",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.9863534515496842e-7,
+  "solSpent": 0.05,
+  "tokensBought": "250878895085",
+  "entryTime": {
+    "$date": "2026-07-12T18:43:35.688Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:43:35.688Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:50:31.568Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.111549997690368e-7,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:50:31.568Z"
+  },
+  "pnlPct": -44.2531,
+  "pnlSol": -0.022126550000000002,
+  "solReceived": 0.02787345
+},
+{
+  "_id": {
+    "$oid": "6a53e075589852e496f4f600"
+  },
+  "mint": "2MdvJvhLCtdW5JsUpytMQY1G7Kx5ttB964D9e4zkpump",
+  "name": "Nigga Tits Token",
+  "symbol": "NiggaTits",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.703246102117281e-8,
+  "solSpent": 0.05,
+  "tokensBought": "648425938865",
+  "entryTime": {
+    "$date": "2026-07-12T18:44:05.948Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:44:05.949Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:45:56.098Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.5335483415097185e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:45:56.097Z"
+  },
+  "pnlPct": -41.2518,
+  "pnlSol": -0.020625900000000003,
+  "solReceived": 0.0293741
+},
+{
+  "_id": {
+    "$oid": "6a53e1fb589852e496f4f601"
+  },
+  "mint": "CHcFAZqvhHoBsjuVPVrs7cYfeo6SbjkcVbQb6RDYpump",
+  "name": "goodcoin",
+  "symbol": "goodcoin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.6614424730128523e-7,
+  "solSpent": 0.05,
+  "tokensBought": "300737696714",
+  "entryTime": {
+    "$date": "2026-07-12T18:50:35.715Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:50:35.716Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:51:41.695Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 8.712087246533019e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:51:41.695Z"
+  },
+  "pnlPct": -47.62485,
+  "pnlSol": -0.023812425,
+  "solReceived": 0.026187575
+},
+{
+  "_id": {
+    "$oid": "6a53e274589852e496f4f602"
+  },
+  "mint": "DoV63EHHr3i2RPzYAnLywfEKM6iF26WRoqrdVdApump",
+  "name": "1",
+  "symbol": "1",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.227463482044407e-8,
+  "solSpent": 0.05,
+  "tokensBought": "801999484906",
+  "entryTime": {
+    "$date": "2026-07-12T18:52:36.007Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:52:36.008Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:52:51.742Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.011213242865745e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:52:51.742Z"
+  },
+  "pnlPct": -51.737606,
+  "pnlSol": -0.025868803000000003,
+  "solReceived": 0.024131197
+},
+{
+  "_id": {
+    "$oid": "6a53e2a0589852e496f4f603"
+  },
+  "mint": "J56PkHHuAoHtjWjVUJ2jwGTPkGvDg37VLmkryx48zYmv",
+  "name": "Scout",
+  "symbol": "SCOUT",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.635728999012146e-8,
+  "solSpent": 0.05,
+  "tokensBought": "654156595136",
+  "entryTime": {
+    "$date": "2026-07-12T18:53:20.789Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:53:20.790Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:54:06.892Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.324169715711996e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:54:06.892Z"
+  },
+  "pnlPct": -56.53834,
+  "pnlSol": -0.028269170000000003,
+  "solReceived": 0.02173083
+},
+{
+  "_id": {
+    "$oid": "6a53e2ce589852e496f4f604"
+  },
+  "mint": "FhZmi93okXcW7J1br7qhZRcxdD3QiTdNLUk9r6KApump",
+  "name": "Scout",
+  "symbol": "Scout",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0883372162285344e-7,
+  "solSpent": 0.05,
+  "tokensBought": "421920083345",
+  "entryTime": {
+    "$date": "2026-07-12T18:54:06.469Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:54:06.470Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:02:42.780Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.381818052796204e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:02:42.780Z"
+  },
+  "pnlPct": -46.17962800000001,
+  "pnlSol": -0.023089814000000004,
+  "solReceived": 0.026910186
+},
+{
+  "_id": {
+    "$oid": "6a53e337589852e496f4f605"
+  },
+  "mint": "PePEpycuRRMEG7LWPuu83f1GgnTJFZT1ieqKyZ3gTjT",
+  "name": "Wizard Pepe",
+  "symbol": "wPEPE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.597028622429356e-8,
+  "solSpent": 0.05,
+  "tokensBought": "892280076424",
+  "entryTime": {
+    "$date": "2026-07-12T18:55:51.171Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:55:51.172Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:57:12.234Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.369294020662924e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T18:57:12.234Z"
+  },
+  "pnlPct": 143.90988799999997,
+  "pnlSol": 0.07195494399999999,
+  "solReceived": 0.121954944
+},
+{
+  "_id": {
+    "$oid": "6a53e3cc589852e496f4f606"
+  },
+  "mint": "5E81Qcy1zXn6mPvAhWy6VYLNuydwPdfsEjV9bkWpump",
+  "name": "Larpscan",
+  "symbol": "Larpscan",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.98132207724161e-8,
+  "solSpent": 0.05,
+  "tokensBought": "715442126674",
+  "entryTime": {
+    "$date": "2026-07-12T18:58:20.928Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:58:20.929Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T18:59:07.354Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.984863146543376e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T18:59:07.354Z"
+  },
+  "pnlPct": -57.319466000000006,
+  "pnlSol": -0.028659733000000003,
+  "solReceived": 0.021340267
+},
+{
+  "_id": {
+    "$oid": "6a53e427589852e496f4f607"
+  },
+  "mint": "3uYmmnSxyvTCQpaVDbrPKt3TumvvYgBt5xG82Hp8pump",
+  "name": "Ballerina Cappuccina",
+  "symbol": "Ballerina",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.4148451712592743e-7,
+  "solSpent": 0.05,
+  "tokensBought": "353133924671",
+  "entryTime": {
+    "$date": "2026-07-12T18:59:51.238Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T18:59:51.239Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:01:07.567Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.4198722666228066e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T19:01:07.567Z"
+  },
+  "pnlPct": 141.25689199999997,
+  "pnlSol": 0.070628446,
+  "solReceived": 0.120628446
+},
+{
+  "_id": {
+    "$oid": "6a53e454589852e496f4f608"
+  },
+  "mint": "HTgAXJp7mAvRYujaJSwfmPP7XFon8MdeP82AXa9jpump",
+  "name": "chillhouse",
+  "symbol": "chillhouse",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.632902853420887e-8,
+  "solSpent": 0.05,
+  "tokensBought": "578630635245",
+  "entryTime": {
+    "$date": "2026-07-12T19:00:36.000Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:00:36.001Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:02:52.724Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8742712099667378e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:02:52.723Z"
+  },
+  "pnlPct": -66.755348,
+  "pnlSol": -0.033377674,
+  "solReceived": 0.016622326
+},
+{
+  "_id": {
+    "$oid": "6a53e4ae589852e496f4f609"
+  },
+  "mint": "8Xju1Zpzk59ef1qhMLrza1rRuTvBwJAqywGwjSPVpump",
+  "name": "CashUnicorn",
+  "symbol": "CashUnicorn",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.230995576383561e-8,
+  "solSpent": 0.05,
+  "tokensBought": "635991927124",
+  "entryTime": {
+    "$date": "2026-07-12T19:02:06.182Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:02:06.184Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:14:53.915Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.8005787217942204e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T19:14:53.914Z"
+  },
+  "pnlPct": 128.686724,
+  "pnlSol": 0.064343362,
+  "solReceived": 0.114343362
+},
+{
+  "_id": {
+    "$oid": "6a53e508589852e496f4f60a"
+  },
+  "mint": "DZgEraVmSVf1F9UEiz2SnV5VKAUGvRXPvUDwpvr6pump",
+  "name": "Espressona Signora",
+  "symbol": "Espressona",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.980737504043509e-8,
+  "solSpent": 0.05,
+  "tokensBought": "459886620201",
+  "entryTime": {
+    "$date": "2026-07-12T19:03:36.261Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:03:36.261Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:05:03.078Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.654037360515135e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:05:03.078Z"
+  },
+  "pnlPct": -57.217066,
+  "pnlSol": -0.028608533000000002,
+  "solReceived": 0.021391467
+},
+{
+  "_id": {
+    "$oid": "6a53e526589852e496f4f60b"
+  },
+  "mint": "HFFvdspHxhV3uvXhHeHUqzNFcrU6uuKb76qg1aF7pump",
+  "name": "simply buy",
+  "symbol": "simply buy",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.22690106114077e-8,
+  "solSpent": 0.05,
+  "tokensBought": "691143003039",
+  "entryTime": {
+    "$date": "2026-07-12T19:04:06.103Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:04:06.104Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:08:08.238Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.280681783844697e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:08:08.237Z"
+  },
+  "pnlPct": -54.683212000000005,
+  "pnlSol": -0.027341606000000004,
+  "solReceived": 0.022658394
+},
+{
+  "_id": {
+    "$oid": "6a53e562589852e496f4f60c"
+  },
+  "mint": "8CvnHnQyndpCuP9aJ33Z8YHypjwRkEoH3rSusJXzpump",
+  "name": "Dishwasher",
+  "symbol": "DISHWASHER",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.189141073215404e-8,
+  "solSpent": 0.05,
+  "tokensBought": "543620728594",
+  "entryTime": {
+    "$date": "2026-07-12T19:05:06.133Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:05:06.133Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:09:53.411Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.1782031283335376e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:09:53.411Z"
+  },
+  "pnlPct": -54.60096,
+  "pnlSol": -0.027300480000000002,
+  "solReceived": 0.02269952
+},
+{
+  "_id": {
+    "$oid": "6a53e652589852e496f4f60d"
+  },
+  "mint": "8snbk4VzZzPmnXbemuLLoUyM4wny92qVDvBRpNQepump",
+  "name": "Nietzschean Cow",
+  "symbol": "Cow",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.031756610073754e-7,
+  "solSpent": 0.05,
+  "tokensBought": "467552022356",
+  "entryTime": {
+    "$date": "2026-07-12T19:09:06.558Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:09:06.559Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:10:23.425Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.025575572262098e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:10:23.424Z"
+  },
+  "pnlPct": -43.690618,
+  "pnlSol": -0.021845309000000004,
+  "solReceived": 0.028154691
+},
+{
+  "_id": {
+    "$oid": "6a53e6ac589852e496f4f60e"
+  },
+  "mint": "9d1mtRpp9Gk5jRZfbW96wywS9wvxetBgCiG2za3mpump",
+  "name": "The Unbothered Cow",
+  "symbol": "Cow",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.221534917588618e-8,
+  "solSpent": 0.05,
+  "tokensBought": "726614224949",
+  "entryTime": {
+    "$date": "2026-07-12T19:10:36.324Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:10:36.325Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:12:58.748Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.2392701363848394e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:12:58.747Z"
+  },
+  "pnlPct": -52.96029,
+  "pnlSol": -0.026480145000000004,
+  "solReceived": 0.023519855
+},
+{
+  "_id": {
+    "$oid": "6a53e733589852e496f4f60f"
+  },
+  "mint": "F9zhyoFACQd1uQ9C5tyiWyD4GDMFTn5741nFwxJApump",
+  "name": "CYBERBULL WITH HAND",
+  "symbol": "CBWH",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.504782438854597e-8,
+  "solSpent": 0.05,
+  "tokensBought": "665564766234",
+  "entryTime": {
+    "$date": "2026-07-12T19:12:51.379Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:12:51.380Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:17:19.187Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.5354036450943956e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T19:17:19.187Z"
+  },
+  "pnlPct": 104.08545799999997,
+  "pnlSol": 0.052042728999999996,
+  "solReceived": 0.102042729
+},
+{
+  "_id": {
+    "$oid": "6a53e742589852e496f4f610"
+  },
+  "mint": "3xp7TZygCbgAyCoojdUfkuAR6jJ2Vmi4T9wHfGvRpump",
+  "name": "catwifhat",
+  "symbol": "CWIF",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.537188644220944e-8,
+  "solSpent": 0.05,
+  "tokensBought": "662704614333",
+  "entryTime": {
+    "$date": "2026-07-12T19:13:06.320Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:13:06.320Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:13:29.031Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.2466784344659774e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:13:29.031Z"
+  },
+  "pnlPct": -43.756942,
+  "pnlSol": -0.021878471000000003,
+  "solReceived": 0.028121529
+},
+{
+  "_id": {
+    "$oid": "6a53e79c589852e496f4f611"
+  },
+  "mint": "GXdLYucBvT2q9PyV9Aj16VyMoUo35YrbNnyvxWKApmfn",
+  "name": "Ansem Strategy",
+  "symbol": "ASTR",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.280918954482707e-8,
+  "solSpent": 0.05,
+  "tokensBought": "698130995140",
+  "entryTime": {
+    "$date": "2026-07-12T19:14:36.525Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:14:36.526Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:16:14.066Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.018149234861837e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:16:14.066Z"
+  },
+  "pnlPct": -57.88719600000001,
+  "pnlSol": -0.028943598000000004,
+  "solReceived": 0.021056402
+},
+{
+  "_id": {
+    "$oid": "6a53e7d8589852e496f4f612"
+  },
+  "mint": "5pTU7fGaXPZCXFoPVfBgiBFhTnCpgQo7FNbobQf5pump",
+  "name": "Magpie",
+  "symbol": "Magpie",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.386459662432305e-8,
+  "solSpent": 0.05,
+  "tokensBought": "676220882972",
+  "entryTime": {
+    "$date": "2026-07-12T19:15:36.520Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:15:36.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:15:38.951Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.4866351747170276e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:15:38.951Z"
+  },
+  "pnlPct": -52.878451999999996,
+  "pnlSol": -0.026439226000000003,
+  "solReceived": 0.023560774
+},
+{
+  "_id": {
+    "$oid": "6a53e7e7589852e496f4f613"
+  },
+  "mint": "GGsAhLa7pR83cDD46XetCPz1hpYnnjbbWDj3BhbDpump",
+  "name": "Magpie",
+  "symbol": "Magpie",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.525489723572603e-8,
+  "solSpent": 0.05,
+  "tokensBought": "546642848224",
+  "entryTime": {
+    "$date": "2026-07-12T19:15:51.529Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:15:51.529Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:17:49.365Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.33447691028024e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:17:49.364Z"
+  },
+  "pnlPct": -41.719938,
+  "pnlSol": -0.020859969000000003,
+  "solReceived": 0.029140031
+},
+{
+  "_id": {
+    "$oid": "6a53e805589852e496f4f614"
+  },
+  "mint": "8TEopmRvHuBC1dv13YenMMieowS4UCwbrGFStK74pump",
+  "name": "Strategic memetic acquisitions",
+  "symbol": "SMA",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 3.3228827524782623e-7,
+  "solSpent": 0.05,
+  "tokensBought": "150399044682",
+  "entryTime": {
+    "$date": "2026-07-12T19:16:21.442Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:16:21.443Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:16:44.211Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.158234379614772e-7,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:16:44.211Z"
+  },
+  "pnlPct": -65.170466,
+  "pnlSol": -0.032585233000000005,
+  "solReceived": 0.017414767
+},
+{
+  "_id": {
+    "$oid": "6a53e823589852e496f4f615"
+  },
+  "mint": "GroHjAsvPsFwg6aFEAZ4NGie1bcYsMhpFv6vz6nvpump",
+  "name": "strategic memetic acquisitions",
+  "symbol": "SMA",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.370080988303866e-8,
+  "solSpent": 0.05,
+  "tokensBought": "590105759668",
+  "entryTime": {
+    "$date": "2026-07-12T19:16:51.819Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:16:51.820Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:17:29.225Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.222326946041899e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:17:29.225Z"
+  },
+  "pnlPct": -61.992166000000005,
+  "pnlSol": -0.030996083000000004,
+  "solReceived": 0.019003917
+},
+{
+  "_id": {
+    "$oid": "6a53e87d589852e496f4f616"
+  },
+  "mint": "EDWbyj1XYFK4FVMDV5SEKUf7qR92JbDBTWyzSUWKpump",
+  "name": "THE BULL CAT",
+  "symbol": "ANSEMCASH",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.4048975476495256e-7,
+  "solSpent": 0.05,
+  "tokensBought": "353779892020",
+  "entryTime": {
+    "$date": "2026-07-12T19:18:21.854Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:18:21.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:33:25.619Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.2573421128733396e-7,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T19:33:25.618Z"
+  },
+  "pnlPct": -11.097688000000009,
+  "pnlSol": -0.005548844000000004,
+  "solReceived": 0.044451156
+},
+{
+  "_id": {
+    "$oid": "6a53e89b589852e496f4f617"
+  },
+  "mint": "2yfb2j6E3N1FQM9YbHs9wPK9RNgtoPsvwegRRiZLpump",
+  "name": "dih",
+  "symbol": "dih",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.05072507513016e-8,
+  "solSpent": 0.05,
+  "tokensBought": "620452674950",
+  "entryTime": {
+    "$date": "2026-07-12T19:18:51.801Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:18:51.802Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:19:04.344Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8810975604122712e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:19:04.344Z"
+  },
+  "pnlPct": -64.26927800000001,
+  "pnlSol": -0.032134639000000007,
+  "solReceived": 0.017865361
+},
+{
+  "_id": {
+    "$oid": "6a53e8aa589852e496f4f618"
+  },
+  "mint": "GDRkAxsSX9xoC18ZnE5WjL9FW1UiaX1ESUa1fGy1pump",
+  "name": "Brandon Meximutt,",
+  "symbol": "Branigger",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.4290263926714043e-7,
+  "solSpent": 0.05,
+  "tokensBought": "360317610959",
+  "entryTime": {
+    "$date": "2026-07-12T19:19:06.658Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:19:06.659Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:19:14.404Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.004236893232399e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:19:14.404Z"
+  },
+  "pnlPct": -78.35794400000002,
+  "pnlSol": -0.039178972000000006,
+  "solReceived": 0.010821028
+},
+{
+  "_id": {
+    "$oid": "6a53e904589852e496f4f619"
+  },
+  "mint": "A7Uks1zjQjWHADRsrZADN3NassPfUMinciDSPBXt7mz",
+  "name": "Space Turtle",
+  "symbol": "Turtle",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.992152332746768e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1000324311533",
+  "entryTime": {
+    "$date": "2026-07-12T19:20:36.960Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:20:36.961Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:21:39.538Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.9505867748262652e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:21:39.538Z"
+  },
+  "pnlPct": -41.025606,
+  "pnlSol": -0.020512803000000003,
+  "solReceived": 0.029487197
+},
+{
+  "_id": {
+    "$oid": "6a53e905589852e496f4f61a"
+  },
+  "mint": "GtDE4dw1fbPtm2ahQ3s3RqdvFKX4QBUGhL67M8Ntpump",
+  "name": "Mister Money",
+  "symbol": "MrMoney",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.2335706483544784e-8,
+  "solSpent": 0.05,
+  "tokensBought": "900748320246",
+  "entryTime": {
+    "$date": "2026-07-12T19:20:37.169Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:20:37.169Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:25:04.897Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.1344158755326526e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:25:04.897Z"
+  },
+  "pnlPct": -43.58374800000001,
+  "pnlSol": -0.021791874000000003,
+  "solReceived": 0.028208126
+},
+{
+  "_id": {
+    "$oid": "6a53e94f589852e496f4f61b"
+  },
+  "mint": "2vB79CrWThJjSq5XsiHThJigV52pX8yLGAC8gE4Spump",
+  "name": "fshnow",
+  "symbol": "FSH",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.561759820301681e-8,
+  "solSpent": 0.05,
+  "tokensBought": "660552311685",
+  "entryTime": {
+    "$date": "2026-07-12T19:21:51.890Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:21:51.892Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:23:09.653Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.108013513301632e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:23:09.653Z"
+  },
+  "pnlPct": -58.966522,
+  "pnlSol": -0.029483261000000004,
+  "solReceived": 0.020516739
+},
+{
+  "_id": {
+    "$oid": "6a53e9c7589852e496f4f61c"
+  },
+  "mint": "FgpGGDH9M53MGTM4aDKzQDCVWbXTFHC5aq7DtExgpump",
+  "name": "win",
+  "symbol": "win",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0908442440304014e-7,
+  "solSpent": 0.05,
+  "tokensBought": "457974151184",
+  "entryTime": {
+    "$date": "2026-07-12T19:23:51.754Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:23:51.755Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:35:40.829Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.294327513353545e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:35:40.829Z"
+  },
+  "pnlPct": -42.38411,
+  "pnlSol": -0.021192055,
+  "solReceived": 0.028807945
+},
+{
+  "_id": {
+    "$oid": "6a53ea5d589852e496f4f61d"
+  },
+  "mint": "QoMiKTHHcukkeTWQu6iEFjS2GKhmXevrwdsufF2pump",
+  "name": "SLOPS",
+  "symbol": "SLOPS",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 2.251589321647908e-7,
+  "solSpent": 0.05,
+  "tokensBought": "221935019069",
+  "entryTime": {
+    "$date": "2026-07-12T19:26:21.844Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:26:21.845Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:41:26.427Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.3590234243621775e-7,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T19:41:26.427Z"
+  },
+  "pnlPct": 4.647109999999996,
+  "pnlSol": 0.002323554999999998,
+  "solReceived": 0.052323555
+},
+{
+  "_id": {
+    "$oid": "6a53ec98589852e496f4f61e"
+  },
+  "mint": "A133KGtAQb7SQmqPyroBZdtLbeFPfpJjh7UGfKi2pump",
+  "name": "Bobby",
+  "symbol": "BOBBY",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.4582956718045716e-7,
+  "solSpent": 0.05,
+  "tokensBought": "345634695724",
+  "entryTime": {
+    "$date": "2026-07-12T19:35:52.008Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:35:52.008Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:36:05.920Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 8.337160847850291e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:36:05.920Z"
+  },
+  "pnlPct": -42.399798,
+  "pnlSol": -0.021199899,
+  "solReceived": 0.028800101
+},
+{
+  "_id": {
+    "$oid": "6a53ecc5589852e496f4f61f"
+  },
+  "mint": "6ZN6eAYw3ZgT8GPrDAmCXSxnQ4eFSNp3KFoyk2Zbpump",
+  "name": "Bobby",
+  "symbol": "Bobby",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.301608587136931e-8,
+  "solSpent": 0.05,
+  "tokensBought": "601710919750",
+  "entryTime": {
+    "$date": "2026-07-12T19:36:37.031Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:36:37.032Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:38:01.096Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.6975869206800902e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T19:38:01.096Z"
+  },
+  "pnlPct": 104.00941999999998,
+  "pnlSol": 0.052004709999999996,
+  "solReceived": 0.10200471
+},
+{
+  "_id": {
+    "$oid": "6a53ece3589852e496f4f620"
+  },
+  "mint": "13zboKvPxu2CVtrzLvj5BXyXqUTQAeqgWiPAxwRhpump",
+  "name": "Cashless Dog",
+  "symbol": "CASHLESSDOG",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.60556414447827e-8,
+  "solSpent": 0.05,
+  "tokensBought": "784918416270",
+  "entryTime": {
+    "$date": "2026-07-12T19:37:07.286Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:37:07.288Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:52:07.425Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.9353498341287205e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T19:52:07.425Z"
+  },
+  "pnlPct": -6.923894,
+  "pnlSol": -0.003461947,
+  "solReceived": 0.046538053
+},
+{
+  "_id": {
+    "$oid": "6a53ed2e589852e496f4f621"
+  },
+  "mint": "F16bVaGj9HudDN8tvacXpHUGeaZySnu1NX12eE6jpump",
+  "name": "looks good sendit",
+  "symbol": "sendit",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.679443390049908e-8,
+  "solSpent": 0.05,
+  "tokensBought": "650434748127",
+  "entryTime": {
+    "$date": "2026-07-12T19:38:22.074Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:38:22.075Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:38:51.174Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.062048361384865e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:38:51.174Z"
+  },
+  "pnlPct": -47.196632,
+  "pnlSol": -0.023598316,
+  "solReceived": 0.026401684
+},
+{
+  "_id": {
+    "$oid": "6a53ed5b589852e496f4f622"
+  },
+  "mint": "hXwv8P9MBVWkjyEZTsC7JqLutmeQNbDc86vUzTjpump",
+  "name": "just buy",
+  "symbol": "buy",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.3726625623462435e-7,
+  "solSpent": 0.05,
+  "tokensBought": "365161621993",
+  "entryTime": {
+    "$date": "2026-07-12T19:39:07.088Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:39:07.089Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:42:51.577Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 8.096837508816337e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:42:51.577Z"
+  },
+  "pnlPct": -40.901140000000005,
+  "pnlSol": -0.02045057,
+  "solReceived": 0.02954943
+},
+{
+  "_id": {
+    "$oid": "6a53ee1e589852e496f4f623"
+  },
+  "mint": "BaUdf1CR4YvDSmaA2SLYWWL9GvrmAVUFrqg6wPfppump",
+  "name": "Echo Protocol",
+  "symbol": "Echo",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.520152332512803e-8,
+  "solSpent": 0.05,
+  "tokensBought": "586284217756",
+  "entryTime": {
+    "$date": "2026-07-12T19:42:22.138Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:42:22.139Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:51:07.318Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.327987311984365e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:51:07.318Z"
+  },
+  "pnlPct": -49.285862,
+  "pnlSol": -0.024642931000000003,
+  "solReceived": 0.025357069
+},
+{
+  "_id": {
+    "$oid": "6a53ee4b589852e496f4f624"
+  },
+  "mint": "J9PTmSsdx3SeYEmhabAexY9oivyPkeYdVU8vWNUnpump",
+  "name": "Simplecoin",
+  "symbol": "SIM",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.404431911230818e-8,
+  "solSpent": 0.05,
+  "tokensBought": "531181514736",
+  "entryTime": {
+    "$date": "2026-07-12T19:43:07.204Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:43:07.205Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:43:51.672Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.448643556320897e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:43:51.671Z"
+  },
+  "pnlPct": -52.768748,
+  "pnlSol": -0.026384374000000002,
+  "solReceived": 0.023615626
+},
+{
+  "_id": {
+    "$oid": "6a53ee78589852e496f4f625"
+  },
+  "mint": "86ur4D75QRhsEwKUTR31X818TCSuSQPzv9KjB8DXpump",
+  "name": "Sukkar",
+  "symbol": "Sukkar",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.13114251081316e-8,
+  "solSpent": 0.05,
+  "tokensBought": "792863457697",
+  "entryTime": {
+    "$date": "2026-07-12T19:43:52.415Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:43:52.416Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:44:06.698Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.877372695561129e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:44:06.698Z"
+  },
+  "pnlPct": -54.406902,
+  "pnlSol": -0.027203451000000003,
+  "solReceived": 0.022796549
+},
+{
+  "_id": {
+    "$oid": "6a53ee87589852e496f4f626"
+  },
+  "mint": "3CLvPzkb2C4JAqR6DQwmqA6txXRwGSnfj6uQQcv3pump",
+  "name": "an obvious runner",
+  "symbol": "nigga",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.401298791027476e-8,
+  "solSpent": 0.05,
+  "tokensBought": "924594584524",
+  "entryTime": {
+    "$date": "2026-07-12T19:44:07.200Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:44:07.200Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:44:26.727Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.1932804919649574e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:44:26.727Z"
+  },
+  "pnlPct": -41.00453,
+  "pnlSol": -0.020502265000000002,
+  "solReceived": 0.029497735
+},
+{
+  "_id": {
+    "$oid": "6a53eee1589852e496f4f627"
+  },
+  "mint": "GBCC94MyAXFPqPLbCdistSFUE52jyF3Xzn1PbeHCpump",
+  "name": "ticker",
+  "symbol": "ticker",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.6990881384330883e-7,
+  "solSpent": 0.05,
+  "tokensBought": "294076672297",
+  "entryTime": {
+    "$date": "2026-07-12T19:45:37.407Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:45:37.407Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:47:27.038Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.9201904676863944e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:47:27.038Z"
+  },
+  "pnlPct": -82.82961,
+  "pnlSol": -0.041414805,
+  "solReceived": 0.008585195
+},
+{
+  "_id": {
+    "$oid": "6a53ef77589852e496f4f628"
+  },
+  "mint": "xyNY6TnpEH3mU5zM8t2AZYYDwqYVyMQipBpZFyLpump",
+  "name": "The Chud Cat",
+  "symbol": "Sweetener",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.829477378121112e-8,
+  "solSpent": 0.05,
+  "tokensBought": "752569086450",
+  "entryTime": {
+    "$date": "2026-07-12T19:48:07.633Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:48:07.634Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:49:57.183Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.185298191599406e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:49:57.183Z"
+  },
+  "pnlPct": -52.092724000000004,
+  "pnlSol": -0.026046362000000003,
+  "solReceived": 0.023953638
+},
+{
+  "_id": {
+    "$oid": "6a53effe589852e496f4f629"
+  },
+  "mint": "9v96JLmpNeReTnoosvXXLgFk7vr1XV2dr9X4F5Jxpump",
+  "name": "Bobby",
+  "symbol": "Bobby",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.3408906358394074e-8,
+  "solSpent": 0.05,
+  "tokensBought": "935045898174",
+  "entryTime": {
+    "$date": "2026-07-12T19:50:22.676Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:50:22.677Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:51:27.328Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.1868671280727044e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:51:27.328Z"
+  },
+  "pnlPct": -40.458054000000004,
+  "pnlSol": -0.020229027000000004,
+  "solReceived": 0.029770973
+},
+{
+  "_id": {
+    "$oid": "6a53f03a589852e496f4f62a"
+  },
+  "mint": "CJJ6PWdpzUJPjqnegLhZajGoEyFbhWBbPvz9NjfwL6qd",
+  "name": "Bobby",
+  "symbol": "Bobby",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0872908455017959e-7,
+  "solSpent": 0.05,
+  "tokensBought": "459470233869",
+  "entryTime": {
+    "$date": "2026-07-12T19:51:22.582Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:51:22.583Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:51:37.351Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.622674653893196e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:51:37.351Z"
+  },
+  "pnlPct": -57.54374800000001,
+  "pnlSol": -0.028771874000000003,
+  "solReceived": 0.021228126
+},
+{
+  "_id": {
+    "$oid": "6a53f085589852e496f4f62b"
+  },
+  "mint": "BpAYkTzkvx1yZ5RsJzfXYLfyeLp1AsdEEV46b5kxpump",
+  "name": "Doll-Heads",
+  "symbol": "DOLLHEADS",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.880333472156328e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1021853093115",
+  "entryTime": {
+    "$date": "2026-07-12T19:52:37.834Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:52:37.835Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:53:12.538Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.2225467579615646e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T19:53:12.538Z"
+  },
+  "pnlPct": 149.35606799999996,
+  "pnlSol": 0.07467803399999999,
+  "solReceived": 0.124678034
+},
+{
+  "_id": {
+    "$oid": "6a53f0b3589852e496f4f62c"
+  },
+  "mint": "NY4J9bpqyc4duch5D8ypkjyCtQHZ3XHGnAnXugMpump",
+  "name": "The Dispenser",
+  "symbol": "Dispenser",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.867281655676703e-8,
+  "solSpent": 0.05,
+  "tokensBought": "727886058675",
+  "entryTime": {
+    "$date": "2026-07-12T19:53:23.186Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:53:23.187Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:54:47.441Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.941899432401404e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:54:47.441Z"
+  },
+  "pnlPct": -42.66111200000001,
+  "pnlSol": -0.021330556000000004,
+  "solReceived": 0.028669444
+},
+{
+  "_id": {
+    "$oid": "6a53f0ef589852e496f4f62d"
+  },
+  "mint": "DAAY41BBSRVjrdCSxs72nU1kXJbHrBWZwkGoJaSADCps",
+  "name": "I LOST TO TRUMP",
+  "symbol": "LOSERS",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.234604484587441e-7,
+  "solSpent": 0.05,
+  "tokensBought": "434496892938",
+  "entryTime": {
+    "$date": "2026-07-12T19:54:23.045Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:54:23.045Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:54:32.631Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.176075307878115e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:54:32.631Z"
+  },
+  "pnlPct": -46.362570000000005,
+  "pnlSol": -0.023181285000000003,
+  "solReceived": 0.026818715
+},
+{
+  "_id": {
+    "$oid": "6a53f148589852e496f4f62e"
+  },
+  "mint": "55gqimHi7d42M6MW9y9fStSRy7yBX7xESj81f2q6pump",
+  "name": "Pump Nuts",
+  "symbol": "NUTS",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1557760529344152e-7,
+  "solSpent": 0.05,
+  "tokensBought": "398288906083",
+  "entryTime": {
+    "$date": "2026-07-12T19:55:52.892Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:55:52.893Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:56:22.902Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.619539378561173e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T19:56:22.901Z"
+  },
+  "pnlPct": 108.42988,
+  "pnlSol": 0.05421494,
+  "solReceived": 0.10421494
+},
+{
+  "_id": {
+    "$oid": "6a53f1fc589852e496f4f62f"
+  },
+  "mint": "5vU1yPs4cCbX6Ck6tu2GaJ2kxr9APRtuW9TbdGvQpump",
+  "name": "mojidoge",
+  "symbol": "MOJI",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.252785140570973e-7,
+  "solSpent": 0.05,
+  "tokensBought": "398796741334",
+  "entryTime": {
+    "$date": "2026-07-12T19:58:52.792Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:58:52.793Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T19:59:43.340Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.388689414848467e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T19:59:43.339Z"
+  },
+  "pnlPct": -49.07284000000001,
+  "pnlSol": -0.024536420000000003,
+  "solReceived": 0.02546358
+},
+{
+  "_id": {
+    "$oid": "6a53f238589852e496f4f630"
+  },
+  "mint": "DyphngZBRQX5E83yY4xZ6dX4v4UVUZR7Vokfvpte93DZ",
+  "name": "dogwifout",
+  "symbol": "wifout",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.838019970488571e-8,
+  "solSpent": 0.05,
+  "tokensBought": "900596717334",
+  "entryTime": {
+    "$date": "2026-07-12T19:59:52.959Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T19:59:52.959Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:00:43.241Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.489262089617891e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:00:43.241Z"
+  },
+  "pnlPct": -37.210514,
+  "pnlSol": -0.018605257,
+  "solReceived": 0.031394743
+},
+{
+  "_id": {
+    "$oid": "6a53f284589852e496f4f631"
+  },
+  "mint": "D6YfuZZE2tocuBWwNH7uEdxhLgECTmp8PtVswteKpump",
+  "name": "mojidoge",
+  "symbol": "MDOGE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.972333681766723e-8,
+  "solSpent": 0.05,
+  "tokensBought": "832451326785",
+  "entryTime": {
+    "$date": "2026-07-12T20:01:08.111Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:01:08.112Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:01:23.244Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.833568228677326e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:01:23.244Z"
+  },
+  "pnlPct": -36.23275000000001,
+  "pnlSol": -0.018116375000000004,
+  "solReceived": 0.031883625
+},
+{
+  "_id": {
+    "$oid": "6a53f338589852e496f4f632"
+  },
+  "mint": "7qrrLK6knuQRSvn7AbcXN1Qv38pJpf4AMim62ug8pump",
+  "name": "Kawaii Cyber Fascism",
+  "symbol": "♡/ACC",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.001505353983044e-8,
+  "solSpent": 0.05,
+  "tokensBought": "624267389159",
+  "entryTime": {
+    "$date": "2026-07-12T20:04:08.037Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:04:08.038Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:06:08.710Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.2337709922557675e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:06:08.710Z"
+  },
+  "pnlPct": -47.177714,
+  "pnlSol": -0.023588857,
+  "solReceived": 0.026411143
+},
+{
+  "_id": {
+    "$oid": "6a53f356589852e496f4f633"
+  },
+  "mint": "5iTqB4dGC2HnW9rN8kkeABnKhoZoAoQ41F7u2yxNpump",
+  "name": "The Charging Bison",
+  "symbol": "BISON",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0348107105705237e-7,
+  "solSpent": 0.05,
+  "tokensBought": "461104815610",
+  "entryTime": {
+    "$date": "2026-07-12T20:04:38.347Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:04:38.348Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:05:03.727Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.8660937554846253e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:05:03.727Z"
+  },
+  "pnlPct": -45.935970000000005,
+  "pnlSol": -0.022967985000000003,
+  "solReceived": 0.027032015
+},
+{
+  "_id": {
+    "$oid": "6a53f383589852e496f4f634"
+  },
+  "mint": "AnpTAsqiGcZnutMwtkbHrznYT5d8Ct4KNA9N8x2Upump",
+  "name": "765262",
+  "symbol": "765262",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.788303753669219e-8,
+  "solSpent": 0.05,
+  "tokensBought": "742216692174",
+  "entryTime": {
+    "$date": "2026-07-12T20:05:23.178Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:05:23.178Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:20:25.114Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 7.994178809570591e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T20:20:25.114Z"
+  },
+  "pnlPct": 18.529621999999996,
+  "pnlSol": 0.009264810999999998,
+  "solReceived": 0.059264811
+},
+{
+  "_id": {
+    "$oid": "6a53f3a0589852e496f4f635"
+  },
+  "mint": "2AtmpNSYKoQ9TisaVRQqgiBsmUogcnRb8ECY4scLpump",
+  "name": "xyra",
+  "symbol": "xyra",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.903061012347251e-8,
+  "solSpent": 0.05,
+  "tokensBought": "632039702581",
+  "entryTime": {
+    "$date": "2026-07-12T20:05:52.976Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:05:52.976Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:06:08.711Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.6112888147483667e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T20:06:08.710Z"
+  },
+  "pnlPct": 103.39209199999999,
+  "pnlSol": 0.051696045999999996,
+  "solReceived": 0.101696046
+},
+{
+  "_id": {
+    "$oid": "6a53f419589852e496f4f636"
+  },
+  "mint": "BbUAjniUVh2W6XsTW1zgwdJjTj9NwxPcE2PwYu67pump",
+  "name": "minification",
+  "symbol": "mini",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.059563841557408e-8,
+  "solSpent": 0.05,
+  "tokensBought": "607933142596",
+  "entryTime": {
+    "$date": "2026-07-12T20:07:53.069Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:07:53.069Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:09:39.075Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.728770468265432e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:09:39.074Z"
+  },
+  "pnlPct": -54.69278,
+  "pnlSol": -0.02734639,
+  "solReceived": 0.02265361
+},
+{
+  "_id": {
+    "$oid": "6a53f491589852e496f4f637"
+  },
+  "mint": "HGPS59Q88WCNFbj1V2JvjT7ptMYf7Si8TeJ4ctxipump",
+  "name": "Return On Investment",
+  "symbol": "ROI",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.2496212283089196e-7,
+  "solSpent": 0.05,
+  "tokensBought": "399806055672",
+  "entryTime": {
+    "$date": "2026-07-12T20:09:53.261Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:09:53.261Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:24:55.561Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.520918457726839e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T20:24:55.561Z"
+  },
+  "pnlPct": -47.8876,
+  "pnlSol": -0.0239438,
+  "solReceived": 0.0260562
+},
+{
+  "_id": {
+    "$oid": "6a53f4dc589852e496f4f638"
+  },
+  "mint": "CZVruU5VvqJvrnqUaCafPgDKpRcGst6AxwtLwrJ5pump",
+  "name": "spacetits",
+  "symbol": "spacetits",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.428609883900198e-8,
+  "solSpent": 0.05,
+  "tokensBought": "592648741637",
+  "entryTime": {
+    "$date": "2026-07-12T20:11:08.523Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:11:08.524Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:11:44.366Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.703790658628175e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:11:44.365Z"
+  },
+  "pnlPct": -56.12695200000001,
+  "pnlSol": -0.028063476000000004,
+  "solReceived": 0.021936524
+},
+{
+  "_id": {
+    "$oid": "6a53f536589852e496f4f639"
+  },
+  "mint": "E2iBSMmqgydbuhxeCibRx7VoAGe61WhG8ZwNb6TYpump",
+  "name": "mojidoge",
+  "symbol": "MOJI",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.3426609685265706e-7,
+  "solSpent": 0.05,
+  "tokensBought": "372111818968",
+  "entryTime": {
+    "$date": "2026-07-12T20:12:38.086Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:12:38.087Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:20:15.180Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 7.72568344743239e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:20:15.180Z"
+  },
+  "pnlPct": -42.536762,
+  "pnlSol": -0.021268381000000003,
+  "solReceived": 0.028731619
+},
+{
+  "_id": {
+    "$oid": "6a53f77f589852e496f4f63a"
+  },
+  "mint": "D9T5mjK3KHKf8nhUJDdiS475idejZbojRfFSBmz6pump",
+  "name": "Pump2",
+  "symbol": "PUMP2",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.2259707223819328e-7,
+  "solSpent": 0.05,
+  "tokensBought": "407320794709",
+  "entryTime": {
+    "$date": "2026-07-12T20:22:23.763Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:22:23.764Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:23:15.541Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.61814157930477e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:23:15.541Z"
+  },
+  "pnlPct": -62.397042,
+  "pnlSol": -0.031198521000000003,
+  "solReceived": 0.018801479
+},
+{
+  "_id": {
+    "$oid": "6a53f7bb589852e496f4f63b"
+  },
+  "mint": "EYQCTrysbkTMeBaXt8jp4URvMTp8uiUxz5oEHbB1pump",
+  "name": "All you had to do was wait",
+  "symbol": "Wait",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.44521726785753e-8,
+  "solSpent": 0.05,
+  "tokensBought": "774918396293",
+  "entryTime": {
+    "$date": "2026-07-12T20:23:23.552Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:23:23.553Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:23:55.469Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.907811982168536e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:23:55.469Z"
+  },
+  "pnlPct": -54.966826000000005,
+  "pnlSol": -0.027483413,
+  "solReceived": 0.022516587
+},
+{
+  "_id": {
+    "$oid": "6a53f7ca589852e496f4f63c"
+  },
+  "mint": "7uJ2KDnVwoavSW27jbWMS66Cd34y6kZbEiG5fzZvpump",
+  "name": " CLOUDMINING V2.0",
+  "symbol": "MINING",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.842150049991675e-8,
+  "solSpent": 0.05,
+  "tokensBought": "624460490823",
+  "entryTime": {
+    "$date": "2026-07-12T20:23:38.962Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:23:38.962Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:36:21.820Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.9874319916178715e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:36:21.819Z"
+  },
+  "pnlPct": -37.759294000000004,
+  "pnlSol": -0.018879647000000003,
+  "solReceived": 0.031120353
+},
+{
+  "_id": {
+    "$oid": "6a53f851589852e496f4f63d"
+  },
+  "mint": "BTtz1K49F6UuoMvZhXCTz7iYka8eSn2Ge8RMGPoWpump",
+  "name": "Benjammis",
+  "symbol": "Benjammis",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.55677493245721e-8,
+  "solSpent": 0.05,
+  "tokensBought": "752451551930",
+  "entryTime": {
+    "$date": "2026-07-12T20:25:53.766Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:25:53.767Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:26:50.795Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.5445463078281226e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:26:50.794Z"
+  },
+  "pnlPct": -46.700096,
+  "pnlSol": -0.023350048,
+  "solReceived": 0.026649952
+},
+{
+  "_id": {
+    "$oid": "6a53f860589852e496f4f63e"
+  },
+  "mint": "5jurshBaCPiFujkNEM4roorySfWnvS4EaUJBWWnzpump",
+  "name": "hula cat",
+  "symbol": "hula",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.3107839091946069e-7,
+  "solSpent": 0.05,
+  "tokensBought": "381157735152",
+  "entryTime": {
+    "$date": "2026-07-12T20:26:08.612Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:26:08.613Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:26:50.795Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.761085244908513e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:26:50.795Z"
+  },
+  "pnlPct": -48.487656,
+  "pnlSol": -0.024243828000000002,
+  "solReceived": 0.025756172
+},
+{
+  "_id": {
+    "$oid": "6a53f8bb589852e496f4f63f"
+  },
+  "mint": "GzSyUdEfASHoGDqSBheVQe4zoMEvTQXD42QzFw3Xpump",
+  "name": "Cute Elite Operatives",
+  "symbol": "CEO",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0039179674067137e-7,
+  "solSpent": 0.05,
+  "tokensBought": "476731126737",
+  "entryTime": {
+    "$date": "2026-07-12T20:27:39.029Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:27:39.029Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:28:06.007Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.8060202532943515e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:28:06.006Z"
+  },
+  "pnlPct": -54.203088,
+  "pnlSol": -0.027101544,
+  "solReceived": 0.022898456
+},
+{
+  "_id": {
+    "$oid": "6a53f8d8589852e496f4f640"
+  },
+  "mint": "AGsLFaLnT21dHp4LAa5gq8CoAmqHWTATknM8CUqUpump",
+  "name": "The Solana Bulls",
+  "symbol": "Herd",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.60870415945839e-8,
+  "solSpent": 0.05,
+  "tokensBought": "519894126677",
+  "entryTime": {
+    "$date": "2026-07-12T20:28:08.782Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:28:08.783Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:36:26.664Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.589884666622174e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:36:26.664Z"
+  },
+  "pnlPct": -41.916828,
+  "pnlSol": -0.020958414,
+  "solReceived": 0.029041586
+},
+{
+  "_id": {
+    "$oid": "6a53f950589852e496f4f641"
+  },
+  "mint": "BnMdAM6Tx2DD6eTaZD78CvGfEYFN3tox4SUFVndPpump",
+  "name": "!!!",
+  "symbol": "!!!",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.285058363333712e-8,
+  "solSpent": 0.05,
+  "tokensBought": "538007531059",
+  "entryTime": {
+    "$date": "2026-07-12T20:30:08.889Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:30:08.890Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:30:26.084Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.955115479302817e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:30:26.083Z"
+  },
+  "pnlPct": -68.21889399999999,
+  "pnlSol": -0.034109447,
+  "solReceived": 0.015890553
+},
+{
+  "_id": {
+    "$oid": "6a53f97e589852e496f4f642"
+  },
+  "mint": "J5XzQQUWC2BK7cUQ78TB5kj1vQcNi2ESqgXqThTzpump",
+  "name": "💊",
+  "symbol": "💊",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.352179048573622e-8,
+  "solSpent": 0.05,
+  "tokensBought": "935156838154",
+  "entryTime": {
+    "$date": "2026-07-12T20:30:54.085Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:30:54.086Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:33:26.341Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.107392321931947e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:33:26.341Z"
+  },
+  "pnlPct": -41.93536600000001,
+  "pnlSol": -0.020967683000000004,
+  "solReceived": 0.029032317
+},
+{
+  "_id": {
+    "$oid": "6a53fa40589852e496f4f643"
+  },
+  "mint": "J2k3WyapGtDaUcALL3SwoYhVALZSuaVuoRC2MTyCpump",
+  "name": "The MAGA Bull",
+  "symbol": "MAGABULL",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.452967432697481e-8,
+  "solSpent": 0.05,
+  "tokensBought": "670189585585",
+  "entryTime": {
+    "$date": "2026-07-12T20:34:08.730Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:34:08.732Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:34:16.514Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8228475279579148e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:34:16.513Z"
+  },
+  "pnlPct": -62.186870000000006,
+  "pnlSol": -0.031093435000000003,
+  "solReceived": 0.018906565
+},
+{
+  "_id": {
+    "$oid": "6a53fa50589852e496f4f644"
+  },
+  "mint": "GWNYjjSPsE6PthXjc61JQrTcjfNerSrRzBakeinqpump",
+  "name": "Girlcoin",
+  "symbol": "Girlcoin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0949738989914959e-7,
+  "solSpent": 0.05,
+  "tokensBought": "457123420982",
+  "entryTime": {
+    "$date": "2026-07-12T20:34:24.172Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:34:24.173Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:39:22.004Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.346815446987702e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T20:39:22.004Z"
+  },
+  "pnlPct": 114.29236599999999,
+  "pnlSol": 0.057146183,
+  "solReceived": 0.107146183
+},
+{
+  "_id": {
+    "$oid": "6a53fae6589852e496f4f645"
+  },
+  "mint": "C8Q51QpqSw2ecWSxCutXFCT2p7yCubPrwiPcmdt9pump",
+  "name": "︶‿︶",
+  "symbol": "︶‿︶",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.772608279980854e-8,
+  "solSpent": 0.05,
+  "tokensBought": "502860285867",
+  "entryTime": {
+    "$date": "2026-07-12T20:36:54.195Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:36:54.195Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:37:06.817Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.005811682562907e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:37:06.817Z"
+  },
+  "pnlPct": -59.735314,
+  "pnlSol": -0.029867657000000002,
+  "solReceived": 0.020132343
+},
+{
+  "_id": {
+    "$oid": "6a53fb31589852e496f4f646"
+  },
+  "mint": "DPd4SfrsoP9Afk1L9bcWAtZYhbsHgo8cvAKueLjypump",
+  "name": "︶‿︶",
+  "symbol": "︶‿︶",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.778732521574662e-7,
+  "solSpent": 0.05,
+  "tokensBought": "280913416807",
+  "entryTime": {
+    "$date": "2026-07-12T20:38:09.100Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:38:09.101Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:38:56.904Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 8.58721881104033e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:38:56.904Z"
+  },
+  "pnlPct": -51.776826,
+  "pnlSol": -0.025888413000000002,
+  "solReceived": 0.024111587
+},
+{
+  "_id": {
+    "$oid": "6a53fb4f589852e496f4f647"
+  },
+  "mint": "GuR8WjSLNCYVJKBWMdw33wEQUuTZ2MtrZDwW9J5vpump",
+  "name": "SYNAPSE Ai",
+  "symbol": "SYN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.130263886596177e-8,
+  "solSpent": 0.05,
+  "tokensBought": "614385708951",
+  "entryTime": {
+    "$date": "2026-07-12T20:38:39.030Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:38:39.031Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:46:12.743Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.624594653429688e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:46:12.743Z"
+  },
+  "pnlPct": -43.216118,
+  "pnlSol": -0.021608059000000002,
+  "solReceived": 0.028391941
+},
+{
+  "_id": {
+    "$oid": "6a53fb6c589852e496f4f648"
+  },
+  "mint": "6y9jJNq8edQd8NXmY5wmMXmVZHNjMTrcaN3VM4Jtpump",
+  "name": "Aureon AI",
+  "symbol": "AUREON",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.128399233503532e-8,
+  "solSpent": 0.05,
+  "tokensBought": "772335201519",
+  "entryTime": {
+    "$date": "2026-07-12T20:39:08.965Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:39:08.966Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:39:37.355Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.2803194142667614e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:39:37.355Z"
+  },
+  "pnlPct": -49.369350000000004,
+  "pnlSol": -0.024684675000000003,
+  "solReceived": 0.025315325
+},
+{
+  "_id": {
+    "$oid": "6a53fb8b589852e496f4f649"
+  },
+  "mint": "Dnet51ju79oqTCxgCjNJWP9U5Hun8NgGnYJh7Dpepump",
+  "name": "Sign The Petiton",
+  "symbol": "PETITION",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0175272377056028e-7,
+  "solSpent": 0.05,
+  "tokensBought": "489885674663",
+  "entryTime": {
+    "$date": "2026-07-12T20:39:39.996Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:39:39.997Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:42:12.207Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.0916802200972584e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:42:12.206Z"
+  },
+  "pnlPct": -69.72313799999999,
+  "pnlSol": -0.034861569,
+  "solReceived": 0.015138431
+},
+{
+  "_id": {
+    "$oid": "6a53fc3f589852e496f4f64a"
+  },
+  "mint": "2G6fNv1HC5oi8DqC52hv8EWBTXZNFEJFQjv6S2VNpump",
+  "name": "Great Blue Heron",
+  "symbol": "Heron",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.082775914350922e-7,
+  "solSpent": 0.05,
+  "tokensBought": "461385309575",
+  "entryTime": {
+    "$date": "2026-07-12T20:42:39.052Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:42:39.053Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:43:27.306Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.426186995009533e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:43:27.306Z"
+  },
+  "pnlPct": -40.73966600000001,
+  "pnlSol": -0.020369833000000004,
+  "solReceived": 0.029630167
+},
+{
+  "_id": {
+    "$oid": "6a53fc99589852e496f4f64b"
+  },
+  "mint": "41Sq3VRJXEhCKyjFcBENGGKrNcXREpjZYDtwTugipump",
+  "name": "My Only Option Now",
+  "symbol": "MOON",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.74344229009087e-8,
+  "solSpent": 0.05,
+  "tokensBought": "512707915966",
+  "entryTime": {
+    "$date": "2026-07-12T20:44:09.092Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:44:09.093Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:45:37.753Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.0095676290738964e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:45:37.752Z"
+  },
+  "pnlPct": -58.90877,
+  "pnlSol": -0.029454385000000003,
+  "solReceived": 0.020545615
+},
+{
+  "_id": {
+    "$oid": "6a53fca8589852e496f4f64c"
+  },
+  "mint": "Hetwu9fG23bxm7bCbQn3miaiekW9RZza7aPhqM1wpump",
+  "name": "Nigslop",
+  "symbol": "Nigslop",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.973577153106465e-8,
+  "solSpent": 0.05,
+  "tokensBought": "505570796961",
+  "entryTime": {
+    "$date": "2026-07-12T20:44:24.975Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:44:24.975Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:47:53.325Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.982754639471863e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:47:53.325Z"
+  },
+  "pnlPct": -39.547544,
+  "pnlSol": -0.019773772000000002,
+  "solReceived": 0.030226228
+},
+{
+  "_id": {
+    "$oid": "6a53fde3589852e496f4f64d"
+  },
+  "mint": "BNPJQfXPjoFNm342Zw67kEu5AbSk3Q4wfykdxo1Rpump",
+  "name": "The Charging Bison",
+  "symbol": "Bison",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0837943628693876e-7,
+  "solSpent": 0.05,
+  "tokensBought": "460951926152",
+  "entryTime": {
+    "$date": "2026-07-12T20:49:39.447Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:49:39.448Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:50:58.011Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.240489683682522e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:50:58.011Z"
+  },
+  "pnlPct": -42.505584,
+  "pnlSol": -0.021252792000000003,
+  "solReceived": 0.028747208
+},
+{
+  "_id": {
+    "$oid": "6a53fde3589852e496f4f64e"
+  },
+  "mint": "2oLonoALrm2Dgb1DQsmMQ93tXxVtJqGu6HurC3tHpump",
+  "name": "Pumpfun changed my life",
+  "symbol": "WIN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.990902722868109e-8,
+  "solSpent": 0.05,
+  "tokensBought": "625095282652",
+  "entryTime": {
+    "$date": "2026-07-12T20:49:39.723Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:49:39.724Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:54:53.453Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.6088917900139919e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T20:54:53.453Z"
+  },
+  "pnlPct": 100.861432,
+  "pnlSol": 0.050430716,
+  "solReceived": 0.100430716
+},
+{
+  "_id": {
+    "$oid": "6a53fe6a589852e496f4f64f"
+  },
+  "mint": "8V2BqYdLmwFNU4q2ypdKaQENwY8TRHiiiuQvDBN8pump",
+  "name": "Scout",
+  "symbol": "Scout",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.159640309032951e-8,
+  "solSpent": 0.05,
+  "tokensBought": "548327168785",
+  "entryTime": {
+    "$date": "2026-07-12T20:51:54.486Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:51:54.487Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:52:28.145Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.4113326749374265e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:52:28.145Z"
+  },
+  "pnlPct": -40.698544000000005,
+  "pnlSol": -0.020349272,
+  "solReceived": 0.029650728
+},
+{
+  "_id": {
+    "$oid": "6a53fed3589852e496f4f650"
+  },
+  "mint": "AMYbjrukENUWo4R21ZhrdrMswZiERnXCbur5cuwnpump",
+  "name": "World Coin",
+  "symbol": "WORLD",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.810409335288108e-8,
+  "solSpent": 0.05,
+  "tokensBought": "733387090890",
+  "entryTime": {
+    "$date": "2026-07-12T20:53:39.512Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:53:39.512Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:53:58.304Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.3593497011893935e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:53:58.303Z"
+  },
+  "pnlPct": -50.762814,
+  "pnlSol": -0.025381407,
+  "solReceived": 0.024618593
+},
+{
+  "_id": {
+    "$oid": "6a53fee2589852e496f4f651"
+  },
+  "mint": "AFAzd1HKjzrCEdYwDVvTKbVrRFfnBhiG2zHhAiGHpump",
+  "name": "just a coin",
+  "symbol": "coin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.725624226229105e-8,
+  "solSpent": 0.05,
+  "tokensBought": "674038426177",
+  "entryTime": {
+    "$date": "2026-07-12T20:53:54.460Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:53:54.461Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:54:13.333Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8456397067829076e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:54:13.332Z"
+  },
+  "pnlPct": -61.662884000000005,
+  "pnlSol": -0.030831442000000004,
+  "solReceived": 0.019168558
+},
+{
+  "_id": {
+    "$oid": "6a53fef1589852e496f4f652"
+  },
+  "mint": "2bmug4rNqeASx9LYvtkSLVpyhw6uvyCbDwbKYivSpump",
+  "name": "MU$K",
+  "symbol": "EL0N",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 4.883415580299646e-8,
+  "solSpent": 0.05,
+  "tokensBought": "1022583965375",
+  "entryTime": {
+    "$date": "2026-07-12T20:54:09.365Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:54:09.365Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:54:48.435Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.8373060427692556e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:54:48.435Z"
+  },
+  "pnlPct": -42.027982,
+  "pnlSol": -0.021013991000000003,
+  "solReceived": 0.028986009
+},
+{
+  "_id": {
+    "$oid": "6a53ff3c589852e496f4f653"
+  },
+  "mint": "9ND798edjRe4uJmqVTdngeH87HtBMHokJwH5tCMWpump",
+  "name": "Copycat",
+  "symbol": "COPYCAT",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.9276147785832278e-7,
+  "solSpent": 0.05,
+  "tokensBought": "259223385450",
+  "entryTime": {
+    "$date": "2026-07-12T20:55:24.865Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:55:24.866Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:07:59.670Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 0,
+  "exitReason": "graduated",
+  "exitTime": {
+    "$date": "2026-07-12T21:07:59.670Z"
+  },
+  "solReceived": 0.05
+},
+{
+  "_id": {
+    "$oid": "6a53ff3c589852e496f4f654"
+  },
+  "mint": "929hYUW368v4ZPRY59uMNDUXjfc1YoCgoDamPDLCpump",
+  "name": "Mencoin",
+  "symbol": "Mencoin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 6.016866696719015e-8,
+  "solSpent": 0.05,
+  "tokensBought": "809424230896",
+  "entryTime": {
+    "$date": "2026-07-12T20:55:24.969Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:55:24.970Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:10:29.926Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.1531959585118881e-7,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T21:10:29.925Z"
+  },
+  "pnlPct": 86.39938199999999,
+  "pnlSol": 0.043199691,
+  "solReceived": 0.093199691
+},
+{
+  "_id": {
+    "$oid": "6a53ff87589852e496f4f655"
+  },
+  "mint": "92HwS3XM1XLNVxJgbiRy4A1cidyFQfxZfiPAStHEhKSU",
+  "name": "Chief Trenches Officer",
+  "symbol": "CTO",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1733605596661896e-7,
+  "solSpent": 0.05,
+  "tokensBought": "425780074711",
+  "entryTime": {
+    "$date": "2026-07-12T20:56:39.495Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T20:56:39.496Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T20:57:23.943Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.4175229823068126e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T20:57:23.943Z"
+  },
+  "pnlPct": -53.891999999999996,
+  "pnlSol": -0.026946,
+  "solReceived": 0.023054
+},
+{
+  "_id": {
+    "$oid": "6a5400d2589852e496f4f656"
+  },
+  "mint": "DbpiUBXPifTJJCsKW4skdV4sd649WRPmg667bBMipump",
+  "name": "Onboarding Women IRL",
+  "symbol": "WOMEN",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.586153800870948e-8,
+  "solSpent": 0.05,
+  "tokensBought": "582947733763",
+  "entryTime": {
+    "$date": "2026-07-12T21:02:10.120Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:02:10.121Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:03:04.398Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.843754435593607e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T21:03:04.398Z"
+  },
+  "pnlPct": -43.567240000000005,
+  "pnlSol": -0.021783620000000004,
+  "solReceived": 0.02821638
+},
+{
+  "_id": {
+    "$oid": "6a54011d589852e496f4f657"
+  },
+  "mint": "9TXXiqwsAp6UiawENHsQB3E3tw7dfFEMU7nDBPr3pump",
+  "name": "Against all odds",
+  "symbol": "ODDS",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.437921597460246e-8,
+  "solSpent": 0.05,
+  "tokensBought": "528350784169",
+  "entryTime": {
+    "$date": "2026-07-12T21:03:25.003Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:03:25.004Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:03:54.351Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 5.5020383691272196e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T21:03:54.351Z"
+  },
+  "pnlPct": -41.900006,
+  "pnlSol": -0.020950003000000002,
+  "solReceived": 0.029049997
+},
+{
+  "_id": {
+    "$oid": "6a540158589852e496f4f658"
+  },
+  "mint": "Di5czeo89x25ZhQDm6XQA6gxpgmSpqabWZEg6Skspump",
+  "name": "19coin",
+  "symbol": "19",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.478681324649243e-8,
+  "solSpent": 0.05,
+  "tokensBought": "962449188197",
+  "entryTime": {
+    "$date": "2026-07-12T21:04:24.763Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:04:24.764Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:05:59.524Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.9014005102071946e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T21:05:59.523Z"
+  },
+  "pnlPct": -44.201972000000005,
+  "pnlSol": -0.022100986000000003,
+  "solReceived": 0.027899014
+},
+{
+  "_id": {
+    "$oid": "6a5401d0589852e496f4f659"
+  },
+  "mint": "DQmBvjLarvCxCRvbQTiW6gBMetsqFgK9eX3p7Bhqpump",
+  "name": "slurp cat",
+  "symbol": "slurp",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1807872737773054e-7,
+  "solSpent": 0.05,
+  "tokensBought": "423103159267",
+  "entryTime": {
+    "$date": "2026-07-12T21:06:24.742Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:06:24.742Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:13:45.299Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.924378507266847e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T21:13:45.299Z"
+  },
+  "pnlPct": -41.441808,
+  "pnlSol": -0.020720904000000002,
+  "solReceived": 0.029279096
+},
+{
+  "_id": {
+    "$oid": "6a540276589852e496f4f65a"
+  },
+  "mint": "BMye8b7A8hVqLSmKhQqZ8j3By2iFto9A71GPP6YQpump",
+  "name": "nom nom cat",
+  "symbol": "nom",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 9.261262341045282e-8,
+  "solSpent": 0.05,
+  "tokensBought": "539460394136",
+  "entryTime": {
+    "$date": "2026-07-12T21:09:10.042Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:09:10.043Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:11:30.010Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.8854166270039822e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T21:11:30.010Z"
+  },
+  "pnlPct": 103.15628399999999,
+  "pnlSol": 0.051578141999999993,
+  "solReceived": 0.101578142
+},
+{
+  "_id": {
+    "$oid": "6a54030c589852e496f4f65b"
+  },
+  "mint": "GczjmS5dNMWwy1KVc81FW5Das212zwfxqzJn9uphpump",
+  "name": "Boycoin",
+  "symbol": "Boycoin",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.7390358262207636e-7,
+  "solSpent": 0.05,
+  "tokensBought": "303715845978",
+  "entryTime": {
+    "$date": "2026-07-12T21:11:40.288Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:11:40.289Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:26:41.468Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 2.385358596909889e-7,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T21:26:41.468Z"
+  },
+  "pnlPct": 44.774546,
+  "pnlSol": 0.022387273,
+  "solReceived": 0.072387273
+},
+{
+  "_id": {
+    "$oid": "6a54032a589852e496f4f65c"
+  },
+  "mint": "8gd7CXB5RJy7ogrZqAyW5c4oMWMBvRzZYTCp5Utcs9sD",
+  "name": "CamTheCan",
+  "symbol": "CAM",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 8.412513595261929e-8,
+  "solSpent": 0.05,
+  "tokensBought": "593782156093",
+  "entryTime": {
+    "$date": "2026-07-12T21:12:10.057Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:12:10.058Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:14:30.282Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.0384586084745055e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T21:14:30.281Z"
+  },
+  "pnlPct": -63.93715399999999,
+  "pnlSol": -0.031968577,
+  "solReceived": 0.018031423
+},
+{
+  "_id": {
+    "$oid": "6a5403b1589852e496f4f65d"
+  },
+  "mint": "8BFjzrqNWJSKUx1NqNJeD888LjWoH4ERbMBaxVTdpump",
+  "name": "Everybody Killa",
+  "symbol": "EBK",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.3585345326743106e-8,
+  "solSpent": 0.05,
+  "tokensBought": "931968948200",
+  "entryTime": {
+    "$date": "2026-07-12T21:14:25.135Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:14:25.136Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:29:26.646Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 3.555148219122024e-8,
+  "exitReason": "timeout",
+  "exitTime": {
+    "$date": "2026-07-12T21:29:26.646Z"
+  },
+  "pnlPct": -33.799082000000006,
+  "pnlSol": -0.016899541000000004,
+  "solReceived": 0.033100459
+},
+{
+  "_id": {
+    "$oid": "6a54041a589852e496f4f65e"
+  },
+  "mint": "3et9X1aegzpt98iSwDomU2kZFMc8cAxEvgkGgyTzpump",
+  "name": "The Bull Bison",
+  "symbol": "Bullsion",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.2019796249449153e-7,
+  "solSpent": 0.05,
+  "tokensBought": "339718760084",
+  "entryTime": {
+    "$date": "2026-07-12T21:16:10.526Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:16:10.526Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:17:00.754Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.145065001138141e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T21:17:00.753Z"
+  },
+  "pnlPct": -58.26771000000001,
+  "pnlSol": -0.029133855000000004,
+  "solReceived": 0.020866145
+},
+{
+  "_id": {
+    "$oid": "6a540483589852e496f4f65f"
+  },
+  "mint": "HqbSQoedcWxWXiw53PWUHFeGwpSFMXTk9s2UdHggpump",
+  "name": "Everybody Killa",
+  "symbol": "EBK",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 5.9016250026517244e-8,
+  "solSpent": 0.05,
+  "tokensBought": "846253493547",
+  "entryTime": {
+    "$date": "2026-07-12T21:17:55.180Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:17:55.181Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:18:10.604Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.2698786305321472e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T21:18:10.604Z"
+  },
+  "pnlPct": 114.56719799999998,
+  "pnlSol": 0.05728359899999999,
+  "solReceived": 0.107283599
+},
+{
+  "_id": {
+    "$oid": "6a5404a1589852e496f4f660"
+  },
+  "mint": "bD8NChcj2NfFcC73QMq74oLtn7BgxyppAyzaLvLpump",
+  "name": "Fefe",
+  "symbol": "FEFE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.948696043203503e-8,
+  "solSpent": 0.05,
+  "tokensBought": "597772885781",
+  "entryTime": {
+    "$date": "2026-07-12T21:18:25.214Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:18:25.214Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:18:55.696Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 4.2240724775591335e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T21:18:55.696Z"
+  },
+  "pnlPct": -49.533836,
+  "pnlSol": -0.024766918000000002,
+  "solReceived": 0.025233082
+},
+{
+  "_id": {
+    "$oid": "6a5404ce589852e496f4f661"
+  },
+  "mint": "8ebo2QX4azbMZ2MDQWSsaJVDb5m1YKmVH27LrRWapump",
+  "name": "Ponzi coin",
+  "symbol": "Ponzi",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 7.681128855147876e-8,
+  "solSpent": 0.05,
+  "tokensBought": "650292095336",
+  "entryTime": {
+    "$date": "2026-07-12T21:19:10.316Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:19:10.317Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:21:46.010Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 1.6329913607837228e-7,
+  "exitReason": "tp",
+  "exitTime": {
+    "$date": "2026-07-12T21:21:46.009Z"
+  },
+  "pnlPct": 112.07365799999998,
+  "pnlSol": 0.056036828999999996,
+  "solReceived": 0.106036829
+},
+{
+  "_id": {
+    "$oid": "6a5405fa589852e496f4f662"
+  },
+  "mint": "BycWuy5JNd3Y7jPvPLBHYjSXA4WEn7SXhSefcxNBpump",
+  "name": "fepe",
+  "symbol": "FEPE",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.0007921282470383e-7,
+  "solSpent": 0.05,
+  "tokensBought": "499164524231",
+  "entryTime": {
+    "$date": "2026-07-12T21:24:10.282Z"
+  },
+  "status": "open",
+  "createdAt": {
+    "$date": "2026-07-12T21:24:10.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:24:10.283Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a5406ae589852e496f4f663"
+  },
+  "mint": "2GkVTxewxEzjU48fFDHRvwj4jPFkFqxTUy4gNUK4pump",
+  "name": "Apu Apustaja",
+  "symbol": "APU",
+  "tradingMode": "dry-run",
+  "entryPriceSol": 1.1825701654425087e-7,
+  "solSpent": 0.05,
+  "tokensBought": "416935977235",
+  "entryTime": {
+    "$date": "2026-07-12T21:27:10.578Z"
+  },
+  "status": "closed",
+  "createdAt": {
+    "$date": "2026-07-12T21:27:10.579Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-12T21:27:16.532Z"
+  },
+  "__v": 0,
+  "exitPriceSol": 6.680411410105594e-8,
+  "exitReason": "sl",
+  "exitTime": {
+    "$date": "2026-07-12T21:27:16.532Z"
+  },
+  "pnlPct": -44.32736,
+  "pnlSol": -0.02216368,
+  "solReceived": 0.02783632
+}]
